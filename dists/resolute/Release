@@ -1,0 +1,24 @@
+Architectures: arm64
+Codename: resolute
+Components: main
+Date: Sat, 28 Nov 2026 08:25:59 +0000
+Description: OnePlus Pad 3 Ubuntu
+Label: erhai
+Origin: erhai
+Suite: resolute
+MD5Sum:
+ 2d224ec219b1756701e26f24091e6ac4            59540 main/binary-arm64/Packages
+ 08133cdd1f2b990cdb0a7f7b72ed453d            17416 main/binary-arm64/Packages.gz
+ 7b357d17826b6b5c66f6f9bf78535e0f            15684 main/binary-arm64/Packages.xz
+SHA1:
+ 938bd0ae8eee17d8c12222a365201d8ac97d4fac            59540 main/binary-arm64/Packages
+ 43763a8e77d2c39d57d82ec7e0728fbbc51cbbca            17416 main/binary-arm64/Packages.gz
+ 60cc1843ca69c182fd34b32f1423217ceb3a2024            15684 main/binary-arm64/Packages.xz
+SHA256:
+ fa50a6a2824ac9fd1e539a4514a28a48b36673b058431bd3dc2c734f65bdc09c            59540 main/binary-arm64/Packages
+ c2c002f7fcc50a77d6058080d8b302109ff3fb554fc5baae0f8d623b829c8ffa            17416 main/binary-arm64/Packages.gz
+ 0cd7ccfb233555d3e166bf67c576cdd84021ba14e4b5b287824e13cc5a29ae0e            15684 main/binary-arm64/Packages.xz
+SHA512:
+ 88b2d8c0b2216af3d61a3c1ce676d6596c384e75d327de76f7e4427f8248a0338d75f95b94933abab22b3d2cc154b7e2de78dcdc6425629a524ea96b9cda1256            59540 main/binary-arm64/Packages
+ f8c83178388ad2d41092ece54e1034ca72d20711e3ddec6bb3df61301e2c16e8dee3e370f541746c44e3582d362882b96565d5d3e6e8a3641d378ef816905a69            17416 main/binary-arm64/Packages.gz
+ 932ab8c7546615b69e345da0a14a229612bd69b12c140440fb115cc6d356a9a7111d54c0fb546ebb5f1d4109b3f117af42aeb56b17a5b3529908fa2be1a5d928            15684 main/binary-arm64/Packages.xz

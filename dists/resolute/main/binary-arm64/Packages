@@ -1,0 +1,1164 @@
+Package: erhai-desktop
+Architecture: arm64
+Version: 1.0.2
+Priority: optional
+Section: metapackages
+Maintainer: JohnTheFarm3r <104281500+JohnTheFarm3r@users.noreply.github.com>
+Installed-Size: 512
+Depends: erhai-repo (= 1), erhai-face-models (= 1), linux-image-erhai (= 7.4.0~rc2-erhai5), libnotify-bin, erhai-motion (= 1.1+erhai1), erhai-speakers (= 1.0+erhai1), gnome-control-center (= 1:50.3-0ubuntu0.2+erhai1), gnome-control-center-data (= 1:50.3-0ubuntu0.2+erhai1), gnome-control-center-faces (= 1:50.3-0ubuntu0.2+erhai1), gnome-settings-daemon (= 50.0-1ubuntu1+erhai1), gnome-settings-daemon-common (= 50.0-1ubuntu1+erhai1), gstreamer1.0-libcamera (= 0.8.0-1+erhai1), gstreamer1.0-pipewire (= 1.6.2-1ubuntu1.3+erhai1), hexagonrpcd (= 0.4.0-1+erhai1), iio-sensor-proxy (= 3.9-0+erhai1), libcamera-ipa (= 0.8.0-1+erhai1), libcamera-v4l2 (= 0.8.0-1+erhai1), libcamera0.8 (= 0.8.0-1+erhai1), libdrm-amdgpu1 (= 2.4.134-3+erhai1), libdrm-common (= 2.4.134-3+erhai1), libdrm2 (= 2.4.134-3+erhai1), libegl-mesa0 (= 26.3.1-1+erhai1), libfastrpc1 (= 0.0.1+git20261113-0+erhai1), libgbm1 (= 26.3.1-1+erhai1), libgl1-mesa-dri (= 26.3.1-1+erhai1), libglx-mesa0 (= 26.3.1-1+erhai1), libhexagonrpc0.4 (= 0.4.0-1+erhai1), libpipewire-0.3-0t64 (= 1.6.2-1ubuntu1.3+erhai1), libpipewire-0.3-common (= 1.6.2-1ubuntu1.3+erhai1), libpipewire-0.3-modules (= 1.6.2-1ubuntu1.3+erhai1), libspa-0.2-bluetooth (= 1.6.2-1ubuntu1.3+erhai1), libspa-0.2-libcamera (= 1.6.2-1ubuntu1.3+erhai1), libspa-0.2-modules (= 1.6.2-1ubuntu1.3+erhai1), libssc2 (= 0.4.3-0+erhai1), mesa-libgallium (= 26.3.1-1+erhai1), mesa-opencl-icd (= 26.3.1-1+erhai1), mesa-vulkan-drivers (= 26.3.1-1+erhai1), pipewire (= 1.6.2-1ubuntu1.3+erhai1), pipewire-alsa (= 1.6.2-1ubuntu1.3+erhai1), pipewire-audio (= 1.6.2-1ubuntu1.3+erhai1), pipewire-bin (= 1.6.2-1ubuntu1.3+erhai1), pipewire-pulse (= 1.6.2-1ubuntu1.3+erhai1), qbootctl (= 0.2.2-1build1+erhai1)
+Filename: pool/main/erhai-desktop_1.0.2_arm64.deb
+Size: 30448
+MD5sum: f2d0e3cc1dae72e4103d5d4939e69612
+SHA1: ec108139b30ffe03957db59dada8588e02b4e6ea
+SHA256: f9213d72c396ddc4ce640673f32c5e08aed6fbc7790346ecce7d022ce1b97a2b
+SHA512: 61f8f808ee3b04e2ede450e09d1022bac8f44c0b64c61d21bc11409eeed7fdc02649b9135b3db318f2ebc7faf2bd126c6953b6b4321b4b513fbb8e042cb701c1
+Description: Ubuntu for the OnePlus Pad 3
+ The configuration of the tablet and the exact versions of the kernel
+ and the hardware packages of this release.
+
+Package: erhai-face-models
+Architecture: all
+Version: 1
+Priority: optional
+Section: misc
+Maintainer: JohnTheFarm3r <104281500+JohnTheFarm3r@users.noreply.github.com>
+Installed-Size: 38036
+Filename: pool/main/erhai-face-models_1_all.deb
+Size: 35885788
+MD5sum: 7f0db18dc9faad393e178bc53c21ef75
+SHA1: ffc3e3416a6c3462257550f3d170938e4aefce20
+SHA256: 1a53b7a203d10350482113376df7f4128a9a0bcca8dee08fbd618493d22c4d1c
+SHA512: bc08875a572620b64c45fcd0070c378f1e37826ab1d26d68787a76f7409e716e66892b06e86fbe49f1f30fc805fa18f8f8bac2d051eb7e516a201e1779285619
+Description: face unlock models for the OnePlus Pad 3
+ YuNet face detection and SFace face recognition (Apache-2.0).
+
+Package: erhai-motion
+Architecture: arm64
+Version: 1.1+erhai1
+Priority: optional
+Section: utils
+Maintainer: erhai <erhai@localhost>
+Installed-Size: 87
+Depends: libc6 (>= 2.38), libglib2.0-0t64 (>= 2.36.0), libssc2 (>= 0.4.3)
+Filename: pool/main/erhai-motion_1.1+erhai1_arm64.deb
+Size: 7576
+MD5sum: 68abc588009b172d92598151e3808dbd
+SHA1: 638b6ec8ebb749df8089b3d022c23ff64a97d895
+SHA256: 15372806b7b518fffd84af4ecc5abbe048a1109481943e3618229be38f4dae32
+SHA512: 05e59fc0d9293e60fb16ec21b9938c74c68ab390745ffb51312f149368e0504c3d670b42ff309660cf273c513c1513027b61f369b300b83e49f5857cef026167
+Description: Motion sensor input device for the OnePlus Pad 3
+ Presents the accelerometer and gyroscope of the sensor core as an input
+ device with the motion sensor layout of game controllers, for games and
+ other programs that read motion. The sensors stream only while a program
+ holds the device open.
+
+Package: erhai-repo
+Architecture: all
+Version: 1
+Priority: optional
+Section: admin
+Maintainer: JohnTheFarm3r <104281500+JohnTheFarm3r@users.noreply.github.com>
+Installed-Size: 48
+Filename: pool/main/erhai-repo_1_all.deb
+Size: 1768
+MD5sum: e8b9aee9c0fbaf0898c537b402fd3639
+SHA1: 8696fa1276a98dc2a0b9654a357d114a3365d979
+SHA256: 80469bfc9b8ac1ee88a4f24981ac7c73d05871872602cc527a8fe0c415e3d53b
+SHA512: 461e1bcb6fc485669d8982d2d85ee2c87b7ece4447f915f40d59fad371a3c935b5e87bac3feb0ab85bc37097eaa5fee56420c9857a6dd0b0929e6921c2fe13a2
+Description: APT repository of the OnePlus Pad 3 build
+ Updates of the system, the kernel and the hardware support from
+ https://johnthefarm3r.github.io/erhai-apt, signed with its key.
+
+Package: erhai-speakers
+Architecture: arm64
+Version: 1.0+erhai1
+Priority: optional
+Section: sound
+Maintainer: erhai <erhai@localhost>
+Installed-Size: 84
+Depends: libasound2t64 (>= 1.0.16), libc6 (>= 2.38), e2fsprogs
+Filename: pool/main/erhai-speakers_1.0+erhai1_arm64.deb
+Size: 9214
+MD5sum: 0023a57aed46e4b3e240415c16821c66
+SHA1: 33d0847aad048dda2eee8b0387d496f131cb9198
+SHA256: c8e315d2e3c2abd93827a9e7415700170ebca9c17eb05e4f22e2c32f7277be57
+SHA512: 1f4cc56f337fc100c2c4719a8232e3dfb03df292bd47edd22544b6d352b237442429c7aa0a3d72d63b5b104b56ba597fae01980f45c26554cf566ad275615efb
+Description: Thermal speaker protection for the OnePlus Pad 3
+ Follows the current each speaker amplifier reports, models the voice
+ coil temperature of every speaker from it and the factory calibration,
+ and turns a speaker down before its coil overheats.
+
+Package: gnome-control-center-data
+Architecture: all
+Version: 1:50.3-0ubuntu0.2+erhai1
+Multi-Arch: foreign
+Priority: optional
+Section: gnome
+Source: gnome-control-center
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 18094
+Depends: dconf-gsettings-backend | gsettings-backend
+Filename: pool/main/gnome-control-center-data_50.3-0ubuntu0.2+erhai1_all.deb
+Size: 2978472
+MD5sum: 249ed2a3eb68be9044fdec7856c90245
+SHA1: 676fada3acf13ab40234e1202e7871dcedcfeb6c
+SHA256: 4acd081b151019d641a5e93c1549006b6b8b32ff19811c3e15bedf71a18aa183
+SHA512: 10bdc1b7bda3ddf2d7a91ae0c76df1ea58c2a5b1c8f1cd90c2e57cc15a16d780c6cca670365b248c0a5f5d60b57c69da01ffed713d340c2c8edf796b74780691
+Description: configuration applets for GNOME - data files
+ This package contains data files (icons, pixmaps, locales files) needed by
+ the configuration applets in the gnome-control-center package.
+
+Package: gnome-control-center-faces
+Architecture: all
+Version: 1:50.3-0ubuntu0.2+erhai1
+Multi-Arch: foreign
+Priority: optional
+Section: gnome
+Source: gnome-control-center
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 1128
+Provides: unity-control-center-faces
+Conflicts: unity-control-center-faces
+Replaces: unity-control-center-faces
+Filename: pool/main/gnome-control-center-faces_50.3-0ubuntu0.2+erhai1_all.deb
+Size: 1115170
+MD5sum: 520e407e784623422133a09bf9a0f1a4
+SHA1: 36aeecff5dc2a97cc79b9aec6bcf38ef4c41de95
+SHA256: 1c527b4babb3ba3c3a7a2da78a0bc851b93e51cdb051a881eaf52b4b49a9de1b
+SHA512: 9984cb3cd6052f59c5d0a93e4b23adbff828aa8375737a73cbee2cbb606386e58335a9591235efaac5046d115448df31cd400ccb75abbb91337aa45fadd238a8
+Description: utilities to configure the GNOME desktop - faces images
+ This package contains images that can be used for user profile's icon
+
+Package: gnome-control-center
+Architecture: arm64
+Version: 1:50.3-0ubuntu0.2+erhai1
+Priority: optional
+Section: gnome
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 4837
+Depends: accountsservice (>= 23.11.69), colord, desktop-file-utils, gnome-control-center-data (<< 1:51~), gnome-control-center-data (>= 1:50.3-0ubuntu0.2+erhai1), gnome-desktop3-data, gnome-online-accounts (>= 3.51.0), gnome-settings-daemon (>= 48~rc), gsettings-desktop-schemas (>= 50~alpha), heif-gdk-pixbuf, heif-thumbnailer, language-selector-gnome (>= 0.179~), libjxl-gdk-pixbuf, mutter-common (>= 47), tecla (>= 47), upower, webp-pixbuf-loader, whoopsie-preferences, libaccountsservice0 (>= 23.13.9), libadwaita-1-0 (>= 1.8~alpha), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libcolord-gtk4-1t64 (>= 0.1.24), libcolord2 (>= 1.4.3), libcups2t64 (>= 1.7.0), libdrm2 (>= 2.4.3), libepoxy0 (>= 1.0), libfontconfig1 (>= 2.12.6), libgcr-4-4 (>= 3.8.0), libgdk-pixbuf-2.0-0 (>= 2.30.1), libglib2.0-0t64 (>= 2.83.0), libgnome-bg-4-2t64 (>= 3.27.90), libgnome-bluetooth-ui-3.0-13 (>= 42~beta), libgnome-desktop-4-2t64 (>= 3.33.4), libgnutls30t64 (>= 3.7.0), libgoa-1.0-0b (>= 3.51.0), libgoa-backend-1.0-2 (>= 3.51.0), libgraphene-1.0-0 (>= 1.5.4), libgsound0t64 (>= 1.0.1), libgtk-4-1 (>= 4.21), libgtop-2.0-11 (>= 2.22.3), libgudev-1.0-0 (>= 146), libibus-1.0-5 (>= 1.5.2), libinsights0 (>= 0.8.1), libjson-glib-1.0-0 (>= 1.5.2), libkrb5-3 (>= 1.8+dfsg), libmalcontent-0-0 (>= 0.14~alpha), libmm-glib0 (>= 1.16.6), libnm0 (>= 1.52.0), libnma-gtk4-0 (>= 1.10.2), libpango-1.0-0 (>= 1.37.2), libpolkit-gobject-1-0 (>= 0.99), libpulse-mainloop-glib0 (>= 0.99.1), libpulse0 (>= 0.99.1), libpwquality1 (>= 1.1.0), libsecret-1-0 (>= 0.7), libsmbclient0 (>= 2:4.0.3+dfsg1), libsoup-3.0-0 (>= 3.0.3), libudisks2-0 (>= 2.0.0), libupower-glib3 (>= 1.90.6), libwacom9 (>= 2.0.0), libwayland-client0 (>= 1.20.0), libwhoopsie-preferences0 (>= 0.9), libx11-6, libxml2-16 (>= 2.14.1)
+Recommends: cracklib-runtime, cups-pk-helper, fwupd, gnome-bluetooth-sendto, gnome-control-center-faces, gnome-remote-desktop (>= 47), gnome-user-docs, ibus, iso-codes, libcanberra-pulse, libspa-0.2-bluetooth | pulseaudio-module-bluetooth, mobile-broadband-provider-info, nm-connection-editor | network-manager-gnome (<< 1.36.0-3~), polkitd, power-profiles-daemon, rygel | rygel-tracker, system-config-printer-common
+Suggests: gnome-software | gnome-packagekit, gnome-user-share, gstreamer1.0-plugins-good (>= 1.18.0), malcontent-gui, realmd
+Breaks: gnome-remote-desktop (<< 42), gnome-shell (<< 49)
+Filename: pool/main/gnome-control-center_50.3-0ubuntu0.2+erhai1_arm64.deb
+Size: 1847146
+MD5sum: f01a370bcc85cd630343e960a5fdb317
+SHA1: 68313b4547845e59732c15a10d2ebe8d48a0b158
+SHA256: aaf6fc979521897776e8180a782e8ec489239ed5ed4815d9fcc8827c90d0f477
+SHA512: 06035108c7711a120744e341e246c9d17ae3a0bc4a51e8c5f41082bd58f456c0008c8975e5201cc2447775223ab124202c7d149950d3a8e998e563a3f7df93a6
+Description: utilities to configure the GNOME desktop
+ This package contains configuration applets for the GNOME desktop,
+ allowing to set accessibility configuration, desktop fonts, keyboard
+ and mouse properties, sound setup, desktop theme and background, user
+ interface properties, screen resolution, and other GNOME parameters.
+ .
+ It also contains a front end to these applets, which can also be
+ accessed with the GNOME panel or the Nautilus file manager.
+
+Package: gnome-settings-daemon-common
+Architecture: all
+Version: 50.0-1ubuntu1+erhai1
+Priority: optional
+Section: gnome
+Source: gnome-settings-daemon
+Maintainer: Ubuntu Desktop Team <ubuntu-desktop@lists.ubuntu.com>
+Original-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 5282
+Provides: gnome-settings-daemon-schemas (= 50.0-1ubuntu1+erhai1)
+Depends: dconf-gsettings-backend | gsettings-backend
+Breaks: gdm (<< 49~alpha.1), gnome-initial-setup (<< 49~alpha), gnome-session (<< 49~alpha.1), gnome-shell (<< 49~alpha.1), ubuntu-session (<< 49~alpha.1)
+Filename: pool/main/gnome-settings-daemon-common_50.0-1ubuntu1+erhai1_all.deb
+Size: 697300
+MD5sum: 42cc5775da8002ee0823306d693b7a69
+SHA1: 69a914f64a02d7faa93cb235a844fb2db1984833
+SHA256: 4a07c20c5f4577b0b11b834240e5680b437fb0962cd46a25b9861d400274bc7f
+SHA512: 53c458fac88109607deaf0edc870b2e0ea5ef30f861d0f37e00709b7c38d71e3f2fb309a6feacb4a828974f0bfa6e1991c293d4a485bc96462b1c8d8c9d61c4c
+Homepage: https://gitlab.gnome.org/GNOME/gnome-settings-daemon
+Description: daemon handling the GNOME session settings - common files
+ This package contains GSettings schemas and other architecture-independent
+ files for GNOME Settings Daemon. It is probably not interesting on its own for
+ end users, but packages may depend on this if they only need to read and write
+ settings & don't themselves care if the settings daemon is actually running or
+ not.
+
+Package: gnome-settings-daemon
+Architecture: arm64
+Version: 50.0-1ubuntu1+erhai1
+Priority: optional
+Section: gnome
+Maintainer: Ubuntu Desktop Team <ubuntu-desktop@lists.ubuntu.com>
+Original-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 1750
+Depends: default-logind | logind, gnome-settings-daemon-common (= 50.0-1ubuntu1+erhai1), gsettings-desktop-schemas (>= 46~beta), libspa-0.2-bluetooth | pulseaudio-module-bluetooth, pipewire-audio | pulseaudio, libaccountsservice0 (>= 0.6.40), libasound2t64 (>= 1.0.16), libc6 (>= 2.38), libcanberra0 (>= 0.16), libcolord2 (>= 0.1.10), libcups2t64 (>= 1.6.0), libfontconfig1 (>= 2.12.6), libgck-2-2 (>= 3.2.2), libgcr-4-4 (>= 3.8.0), libgeoclue-2-0 (>= 2.4.0), libgeocode-glib-2-0 (>= 3.26.3), libglib2.0-0t64 (>= 2.83.0), libgnome-desktop-4-2t64 (>= 3.34.2), libgudev-1.0-0 (>= 146), libgweather-4-0t64 (>= 4.1), libmm-glib0 (>= 0.7.991), libnm0 (>= 1.0.0), libnotify4 (>= 0.8.7), libp11-kit0 (>= 0.25.0), libpolkit-gobject-1-0 (>= 0.114), libpulse-mainloop-glib0 (>= 0.99.1), libpulse0 (>= 0.99.1), libsystemd0 (>= 213), libupower-glib3 (>= 0.99.12), libx11-6, libxfixes3 (>= 1:6.0.0)
+Recommends: iio-sensor-proxy, pipewire-audio, pkexec, systemd-oomd, x11-xserver-utils
+Suggests: usbguard
+Breaks: gnome-shell (<< 47~rc), mutter-common (<< 47~rc), phosh (<< 0.50~rc)
+Filename: pool/main/gnome-settings-daemon_50.0-1ubuntu1+erhai1_arm64.deb
+Size: 305338
+MD5sum: 21a381c29d002cec6f9ce55e90d7efd3
+SHA1: 0ab92df83bd153eafdeaf9540461faf383bc76d1
+SHA256: af2c0753736feb913529e7e03729bdcffe6a9470f9cf44255bd88574a5c24bd2
+SHA512: 9297587cb1356bebdfcd45a4996d9e4dc20d4d8173222626299c8e10c822032b435f59da50529fd1f94b7e8b1a3b43432980640111ab49120882c80c75532c5c
+Homepage: https://gitlab.gnome.org/GNOME/gnome-settings-daemon
+Description: daemon handling the GNOME session settings
+ This package contains the daemon which is responsible for setting the
+ various parameters of a GNOME session and the applications that run
+ under it. It handles the following kinds of settings:
+ .
+  * Keyboard: layout, accessibility options, shortcuts, media keys
+  * Clipboard management
+  * Theming: background, icons, GTK+ applications
+  * Cleanup of unused files
+  * Mouse: cursors, speed, accessibility options
+  * Startup of other daemons: screensaver, sound daemon
+ .
+ It also sets various application settings through X resources and
+ freedesktop.org XSETTINGS.
+
+Package: gstreamer1.0-libcamera
+Architecture: arm64
+Version: 0.8.0-1+erhai1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libcamera
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 259
+Depends: libc6 (>= 2.32), libcamera0.8 (>= 0.8.0), libgcc-s1 (>= 3.3.1), libglib2.0-0t64 (>= 2.80.0), libgstreamer-plugins-base1.0-0 (>= 1.22.0), libgstreamer1.0-0 (>= 1.18.0), libstdc++6 (>= 13.1)
+Breaks: libcamera0 (<< 0.0.3-1~)
+Replaces: libcamera0 (<< 0.0.3-1~)
+Filename: pool/main/gstreamer1.0-libcamera_0.8.0-1+erhai1_arm64.deb
+Size: 66260
+MD5sum: d60d1fb0f670ff9fcd148efb71b9b8b9
+SHA1: f586ecdbc2e6766db5cd087fd3569f6ea08070f8
+SHA256: 70b3ec2266a983f5a38644c5cfc37bb028dd9385e5041b2209095532ee55b416
+SHA512: 3d7646dd871d74e379b6d5037ee363f7536ee9ac865880ae8b89dc65db04a7a1602d1860273362c7987b4106bf911c3ba842d67e97049f35cfe4170b26f9b1ac
+Homepage: https://libcamera.org/
+Description: complex camera support library (GStreamer plugin)
+ libcamera is a complex camera support library which handles low-level
+ control of the camera devices, providing a unified higher-level
+ programming interface to the applications.
+ .
+ This package contains the libcamera GStreamer plugin.
+
+Package: gstreamer1.0-pipewire
+Architecture: arm64
+Version: 1.6.2-1ubuntu1.3+erhai1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: pipewire
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
+Installed-Size: 221
+Depends: pipewire (= 1.6.2-1ubuntu1.3+erhai1), libc6 (>= 2.38), libglib2.0-0t64 (>= 2.80.0), libgstreamer-plugins-base1.0-0 (>= 1.23.1), libgstreamer1.0-0 (>= 1.16.0), libpipewire-0.3-0t64 (= 1.6.2-1ubuntu1.3+erhai1)
+Filename: pool/main/gstreamer1.0-pipewire_1.6.2-1ubuntu1.3+erhai1_arm64.deb
+Size: 77658
+MD5sum: d305953a8ac608d2f0be408c89360bc5
+SHA1: d39f344f0c295d6308a8d56e360dac212ce85185
+SHA256: 0cfbfee19d00d13d46ba4f8bad0c2d11cc86d886037e144381e53c932f5d417a
+SHA512: b8d7ed08c6b5ddbf9f869c67427567f22002f0c354eba156ca042280cead31e25c8e2c3c75c5df2eca06679bcd57c6cf530e28007aac59abc0e3994df20c2d31
+Homepage: https://pipewire.org/
+Description: GStreamer 1.0 plugin for the PipeWire multimedia server
+ PipeWire is a server and user space API to deal with multimedia
+ pipelines. This includes:
+ .
+  - Making available sources of audio and video (such as from a capture devices
+    or application provided streams) and multiplexing this with clients.
+  - Accessing sources of audio and video for consumption.
+  - Generating graphs for audio and video processing.
+ .
+ This package contains a plugin to make devices managed by the PipeWire
+ server available as GStreamer sources and sinks.
+
+Package: hexagonrpcd
+Architecture: arm64
+Version: 0.4.0-1+erhai1
+Multi-Arch: foreign
+Priority: optional
+Section: otherosfs
+Source: hexagonrpc
+Maintainer: DebianOnMobile Maintainers <debian-on-mobile-maintainers@alioth-lists.debian.net>
+Installed-Size: 175
+Depends: adduser, udev, libc6 (>= 2.34), libhexagonrpc0.4 (>= 0.4.0)
+Recommends: droid-juicer
+Filename: pool/main/hexagonrpcd_0.4.0-1+erhai1_arm64.deb
+Size: 24624
+MD5sum: 1b7488ca9dd6f83a29c34656b922e0ec
+SHA1: 762edb3e86e6e576b37d1df7eae0c169210f6243
+SHA256: 7872717efa1640dc35d0095b313ac07ad73d3115a1bc37aac08170e764d8da83
+SHA512: fca822e088b6cfcfef177d9570143638e3910625696858be96733fc824f9d5893dc73dccdd04589a01f330ea5441a7998f271d816dce9ba68c2d8bd4d6720c42
+Homepage: https://github.com/linux-msm/hexagonrpc
+Description: Daemon to communicate with Qualcomm DSPs
+ Qualcomm processors include Digital Signal Processors (DSP) which can be
+ accessed from Linux using the FastRPC protocol. This protocol is used to:
+  * serve remote files to the DSPs
+  * call functions to offload work to the DSPs
+ .
+ This package contains hexagonrpcd, a daemon used to communicate with the
+ Context Hub Runtime Environment (a DSP program that manages sensors) using
+ the FastRPC protocol.
+
+Package: iio-sensor-proxy
+Architecture: arm64
+Version: 3.9-0+erhai1
+Priority: optional
+Section: utils
+Maintainer: Ritesh Raj Sarraf <rrs@debian.org>
+Installed-Size: 235
+Depends: libc6 (>= 2.38), libglib2.0-0t64 (>= 2.76.0), libgudev-1.0-0 (>= 234), libpolkit-gobject-1-0 (>= 0.99), libssc2 (>= 0.4.3)
+Suggests: systemd
+Filename: pool/main/iio-sensor-proxy_3.9-0+erhai1_arm64.deb
+Size: 40060
+MD5sum: f8ec9dce41d8899a2b0bcb09f6739a4f
+SHA1: 13245729bb3c202463723b43f4aafa58d2bbf4a6
+SHA256: 9a53a12c3386fe35dc29dfb6d1d60455c270c4efee475202dbe5efd8e9083932
+SHA512: 081b1301523c05babe807e190dce14f8b40cadacb265759065231615bfbcd3c8c3ff394334b31d0d8e3acc5d46062218b386a0151bf0e353ef0f0e29fb956021
+Homepage: https://gitlab.freedesktop.org/hadess/iio-sensor-proxy
+Description: IIO sensors to D-Bus proxy
+ Industrial I/O subsystem is intended to provide support for devices
+ that in some sense are analog to digital or digital to analog convertors
+ .
+ Devices that fall into this category are:
+  * ADCs
+  * Accelerometers
+  * Gyros
+  * IMUs
+  * Capacitance to Digital Converters (CDCs)
+  * Pressure Sensors
+  * Color, Light and Proximity Sensors
+  * Temperature Sensors
+  * Magnetometers
+  * DACs
+  * DDS (Direct Digital Synthesis)
+  * PLLs (Phase Locked Loops)
+  * Variable/Programmable Gain Amplifiers (VGA, PGA)
+ .
+ Many ultrabooks ship with some of these devices. iio-sensor-proxy is
+ intended to serve as a proxy, providing access to these devices through
+ a D-Bus interface
+
+Package: libcamera-ipa
+Architecture: arm64
+Version: 0.8.0-1+erhai1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libcamera
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 6418
+Depends: libc6 (>= 2.38), libcamera0.8 (>= 0.8.0), libgcc-s1 (>= 4.2), libpisp1 (>= 1.3.0), libstdc++6 (>= 14)
+Breaks: libcamera0 (<< 0.0.3-1~)
+Replaces: libcamera0 (<< 0.0.3-1~)
+Filename: pool/main/libcamera-ipa_0.8.0-1+erhai1_arm64.deb
+Size: 811542
+MD5sum: 17d3e0248992c9169cab22d14420eea8
+SHA1: 52b7cfdf969b026955788eb16fe05a25197efc93
+SHA256: 347a8554ccdee70105e5774e0fea0c31d6621c637d938b419d8312803aca0aab
+SHA512: 80342e092b344e3a0a68bdc9b22da4f12b85085d516a5dfe5c1f04911298367a672d5c9d40f6595a92a235cde99ea08e145ad22d2ce107d5361f80a4e3dd1194
+Homepage: https://libcamera.org/
+Description: complex camera support library (IPA modules)
+ libcamera is a complex camera support library which handles low-level
+ control of the camera devices, providing a unified higher-level
+ programming interface to the applications.
+ .
+ This package contains the libcamera IPA (Image Processing Algorithms) modules.
+
+Package: libcamera-v4l2
+Architecture: arm64
+Version: 0.8.0-1+erhai1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libcamera
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 195
+Depends: libc6 (>= 2.34), libcamera0.8 (>= 0.8.0), libgcc-s1 (>= 4.2), libstdc++6 (>= 13.1)
+Breaks: libcamera0 (<< 0.0.3-1~)
+Replaces: libcamera0 (<< 0.0.3-1~)
+Filename: pool/main/libcamera-v4l2_0.8.0-1+erhai1_arm64.deb
+Size: 48948
+MD5sum: 87ff16ddb26c9f45098f92ab04c9444e
+SHA1: c69d60cd9532e811d7f3a0cf2ce39fc06cbc77e9
+SHA256: 480cd3e9c46d49a2c3175aae3a8a87746429ad1d00af9ec3ae142023a1437bde
+SHA512: 8dd6398621e26c2dfbb7a4e5d238b1f50c7242e6e4735942c9b380825fd14c6980790391e0a64b2fee17f71f2d1200ea7d9b11b065a8b7de442c17bc6ee1bce9
+Homepage: https://libcamera.org/
+Description: complex camera support library (V4L2 module)
+ libcamera is a complex camera support library which handles low-level
+ control of the camera devices, providing a unified higher-level
+ programming interface to the applications.
+ .
+ This package contains the libcamera V4L2 module.
+
+Package: libcamera0.8
+Architecture: arm64
+Version: 0.8.0-1+erhai1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libcamera
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 2572
+Depends: libc6 (>= 2.38), libdw1t64 (>= 0.158), libegl1, libgcc-s1 (>= 3.3.1), libgles2, libgnutls30t64 (>= 3.7.3), liblttng-ust1t64 (>= 2.13.0), libpisp1 (>= 1.3.0), libstdc++6 (>= 14), libudev1 (>= 183), libyaml-0-2, libyuv0 (>= 0.0.1922)
+Recommends: libcamera-ipa (= 0.8.0-1+erhai1)
+Breaks: libcamera0 (<< 0.0.3-1~)
+Replaces: libcamera0 (<< 0.0.3-1~)
+Filename: pool/main/libcamera0.8_0.8.0-1+erhai1_arm64.deb
+Size: 790918
+MD5sum: ce71879a758743436fdeb3983e16cf3b
+SHA1: 937a65a7f965121c9f7ab474f1837a403abf839f
+SHA256: 5d9d8ffdb0462e4309df3271d7d673e43508793c85d7376616b46bc8a3d98f2c
+SHA512: 48c6c57ab938dbeffc48816729cd611c74f2846a3d34f7addb41c1c53b2cf3ecf439bea68a05ed36370cd3a7ab6cc70895bef55480851bac2ffefb4ace61b306
+Homepage: https://libcamera.org/
+Description: complex camera support library
+ libcamera is a complex camera support library which handles low-level
+ control of the camera devices, providing a unified higher-level
+ programming interface to the applications.
+
+Package: libdrm-amdgpu1
+Architecture: arm64
+Version: 2.4.134-3+erhai1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libdrm
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 91
+Depends: libc6 (>= 2.38), libdrm2 (>= 2.4.108)
+Filename: pool/main/libdrm-amdgpu1_2.4.134-3+erhai1_arm64.deb
+Size: 24646
+MD5sum: 6e8c153aebd67b8497d5b7b7edbae5a6
+SHA1: 77a630f649b5188da6d524d706017e81c4d417fa
+SHA256: f5a52ed50d2af45112d7a5967433bbd3bae55d8357823006cb36b7fb47f82ce1
+SHA512: 5b04a8753e2fce16324e84fe2ea74f5c6f948d66ad64c77d0acf9d74a20d85ce3b327e5b30cf3d4b3870f4b72b896b8e784fc431178e95b1f44f16bfcde8ca1c
+Homepage: https://gitlab.freedesktop.org/mesa/libdrm/
+Description: Userspace interface to amdgpu-specific kernel DRM services -- runtime
+ This library implements the userspace interface to the kernel DRM
+ services.  DRM stands for "Direct Rendering Manager", which is the
+ kernelspace portion of the "Direct Rendering Infrastructure" (DRI).
+ The DRI is currently used on Linux to provide hardware-accelerated
+ OpenGL drivers.
+
+Package: libdrm-common
+Architecture: all
+Version: 2.4.134-3+erhai1
+Multi-Arch: foreign
+Priority: optional
+Section: libs
+Source: libdrm
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 41
+Filename: pool/main/libdrm-common_2.4.134-3+erhai1_all.deb
+Size: 8414
+MD5sum: 5bb3e7679e102cbbd54493ab2dd9aec6
+SHA1: bad3647b9e57bc1f1fefeb7de75e8099805466d1
+SHA256: 07e091a0a5d4dcee33a955b0a80a2e9f9e26465a3f1b97480e1346593ba9a017
+SHA512: 1d0546db76277b64c6a9959218b25d3e2f62fc96c94c34f46a6e5bb3e404bb603897c988f8ffb6c0ed05c2da6aca438bc2ac23b1736e97948ae41b1a9e42a275
+Homepage: https://gitlab.freedesktop.org/mesa/libdrm/
+Description: Userspace interface to kernel DRM services -- common files
+ This library implements the userspace interface to the kernel DRM
+ services.  DRM stands for "Direct Rendering Manager", which is the
+ kernelspace portion of the "Direct Rendering Infrastructure" (DRI).
+ The DRI is currently used on Linux to provide hardware-accelerated
+ OpenGL drivers.
+ .
+ This package provides common files for libdrm.
+
+Package: libdrm2
+Architecture: arm64
+Version: 2.4.134-3+erhai1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libdrm
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 158
+Depends: libdrm-common (>= 2.4.134-3+erhai1), libc6 (>= 2.38)
+Filename: pool/main/libdrm2_2.4.134-3+erhai1_arm64.deb
+Size: 41430
+MD5sum: 38aff485dddfb8d1efad8e055b1ad63c
+SHA1: 4ec80bab2c506defed1c1f0aac60da3898ee2543
+SHA256: d2ae2f5c03be200a55cb905b55b80f3b6616f6e0c11587e62f7d98703dd5d73e
+SHA512: f16b6454b4c045c7dbd087589f1d6e80e14b4731a768b27a928abac023299a1724aa000251b04300df517b18e3f28a48927d58a65396ee9da016d4bced39dedf
+Homepage: https://gitlab.freedesktop.org/mesa/libdrm/
+Description: Userspace interface to kernel DRM services -- runtime
+ This library implements the userspace interface to the kernel DRM
+ services.  DRM stands for "Direct Rendering Manager", which is the
+ kernelspace portion of the "Direct Rendering Infrastructure" (DRI).
+ The DRI is currently used on Linux to provide hardware-accelerated
+ OpenGL drivers.
+ .
+ This package provides the runtime environment for libdrm.
+
+Package: libegl-mesa0
+Architecture: arm64
+Version: 26.3.1-1+erhai1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: mesa
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 432
+Provides: libegl-vendor
+Depends: libgbm1 (= 26.3.1-1+erhai1), mesa-libgallium (= 26.3.1-1+erhai1), libc6 (>= 2.38), libdrm2 (>= 2.4.134-3~), libexpat1 (>= 2.0.1), libwayland-client0 (>= 1.24.0), libx11-6, libx11-xcb1, libxcb-dri3-0 (>= 1.13), libxcb-present0, libxcb-randr0 (>= 1.3), libxcb-shm0, libxcb-xfixes0, libxcb1 (>= 1.6)
+Filename: pool/main/libegl-mesa0_26.3.1-1+erhai1_arm64.deb
+Size: 133612
+MD5sum: 6822c55e199ebbfae287cf5744690483
+SHA1: af0002a7edb7f71bf613aa2d49eda17784115e1b
+SHA256: 8249bb788cc2ea8d9848e3225cf130e991769706411ff8861391bb8446f583d9
+SHA512: 7d91b938d05db68360f1775e3eb6b3f5bf23766dff4c302928e57f5620976cae59795b993ab4010e8af42a247393ad08b4123be6163d6f8a3da5d282d44d7424
+Homepage: https://mesa3d.org/
+Description: free implementation of the EGL API -- Mesa vendor library
+ This package contains the EGL native platform graphics interface library.
+ EGL provides a platform-agnostic mechanism for creating rendering surfaces
+ for use with other graphics libraries, such as OpenGL|ES.
+ .
+ This package contains the Mesa vendor library for EGL.
+
+Package: libfastrpc1
+Architecture: arm64
+Version: 0.0.1+git20261113-0+erhai1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: fastrpc
+Maintainer: erhai <erhai@localhost>
+Installed-Size: 475
+Depends: libbsd0 (>= 0.0), libc6 (>= 2.38), libyaml-0-2
+Filename: pool/main/libfastrpc1_0.0.1+git20261113-0+erhai1_arm64.deb
+Size: 150756
+MD5sum: e90d04bf966eb5f9b2a80bff31398bd5
+SHA1: fd0d3fe5c98f5a7a8dc63d60a00c50cf6a210b15
+SHA256: b400266eb5bad699de1788d1f0236c18715b5d069cb879e4f134f3a2b2951650
+SHA512: a4db25a4c0672ed6fc25d93a66442e20a97d12027e79f57f235d1123a58992e44ab53f9a838fd122d0daab1d2fafeceb3b90fa55f9f6443470e47263000fe667
+Homepage: https://github.com/qualcomm/fastrpc
+Description: Qualcomm FastRPC client library for the compute DSP
+ Runs code on the Hexagon compute DSP (the NPU) through the kernel FastRPC
+ driver: libcdsprpc and its default listener. The audio DSP stays with
+ hexagonrpcd, so the DSP daemons and their udev rules are not included.
+
+Package: libgbm1
+Architecture: arm64
+Version: 26.3.1-1+erhai1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: mesa
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 244
+Depends: mesa-libgallium (= 26.3.1-1+erhai1), libc6 (>= 2.38), libdrm2 (>= 2.4.134-3~), libexpat1 (>= 2.0.1)
+Filename: pool/main/libgbm1_26.3.1-1+erhai1_arm64.deb
+Size: 54548
+MD5sum: a953fbcb1f9f4fe74ff877d8427bffe3
+SHA1: e4eca865d5daae493bd83f0e5c791cab023ce19d
+SHA256: 671666e6fa184aa5428cc4c64c46cdef895fd3d62d2e8981cfa4750ee1af4a30
+SHA512: 566c4d3d4516fc0ab7ccec5344940901637fb04de67602fb19f014183de80618987d536f050ee45d93e4f154a03c705506f00912c4716547c11bd23fd9c68919
+Homepage: https://mesa3d.org/
+Description: generic buffer management API -- runtime
+ This package contains the GBM buffer management library.  It provides a
+ mechanism for allocating buffers for graphics rendering tied to Mesa.
+ .
+ GBM is intended to be used as a native platform for EGL on drm or openwfd.
+
+Package: libgl1-mesa-dri
+Architecture: arm64
+Version: 26.3.1-1+erhai1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: mesa
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 267
+Depends: libgbm1 (= 26.3.1-1+erhai1), libvulkan1, libc6 (>= 2.34)
+Filename: pool/main/libgl1-mesa-dri_26.3.1-1+erhai1_arm64.deb
+Size: 39252
+MD5sum: 5c63278161472a7207cd92aa0daac1fe
+SHA1: 426a8edde5a2f510bfd0fd38761bf1bcd70c9cd5
+SHA256: 3ad7eecb14cb60dd722579251ce27f1b3a2bfcb34bf79ee71daee0ffdc25b84b
+SHA512: 34b4befd976cbf7ec57903350e9349b387c7e282c97cf17096e1cc23755ecfb06f8b57b78975b813e3acead48416e7e6b148fb28dc4e15dbe8dbe85ce2613ef5
+Homepage: https://mesa3d.org/
+Description: free implementation of the OpenGL API -- DRI modules
+ This version of Mesa provides GLX and DRI capabilities: it is capable of
+ both direct and indirect rendering.  For direct rendering, it can use DRI
+ modules from the libgl1-mesa-dri package to accelerate drawing.
+ .
+ This package does not include the OpenGL library itself, only the DRI
+ modules for accelerating direct rendering.
+ .
+ For a complete description of Mesa, please look at the
+ libglx-mesa0 package.
+
+Package: libglx-mesa0
+Architecture: arm64
+Version: 26.3.1-1+erhai1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: mesa
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 429
+Provides: libglx-vendor
+Depends: libgl1-mesa-dri, mesa-libgallium (= 26.3.1-1+erhai1), libc6 (>= 2.38), libdrm2 (>= 2.4.134-3~), libexpat1 (>= 2.0.1), libx11-6 (>= 2:1.4.99.1), libx11-xcb1, libxcb-dri3-0, libxcb-glx0 (>= 1.8), libxcb-present0, libxcb-shm0, libxcb-xfixes0, libxcb1, libxext6, libxxf86vm1 (>= 1:1.1.4)
+Breaks: glx-diversions (<< 0.8.4~), libopengl-perl (<< 0.6704+dfsg-2)
+Filename: pool/main/libglx-mesa0_26.3.1-1+erhai1_arm64.deb
+Size: 131614
+MD5sum: 32aa107b0cbc767c46658aecf94af19d
+SHA1: 8c3b21b83ad81fb4be6a972116c4efa83f727404
+SHA256: eadb58446b0c230cb2ef91399f6e2bb4e5cc5ddc5617a50b677d586c1afd84a6
+SHA512: 77f657451ea7fe7966d8520003734ea2112c5aa9211db58b90f3dd771e4517cc664481a1188902e096a35feccfdec67fd410b29f26999b2a1952056a949050e8
+Homepage: https://mesa3d.org/
+Description: free implementation of the OpenGL API -- GLX vendor library
+ Mesa is a 3-D graphics library with an API which is very similar to
+ that of OpenGL.  To the extent that Mesa utilizes the OpenGL command
+ syntax or state machine, it is being used with authorization from
+ Silicon Graphics, Inc.  However, the authors make no claim that Mesa
+ is in any way a compatible replacement for OpenGL or associated with
+ Silicon Graphics, Inc.
+ .
+ This version of Mesa provides GLX and DRI capabilities: it is capable of
+ both direct and indirect rendering.  For direct rendering, it can use DRI
+ modules from the libgl1-mesa-dri package to accelerate drawing.
+ .
+ This package does not include the modules themselves: these can be found
+ in the libgl1-mesa-dri package.
+
+Package: libhexagonrpc0.4
+Architecture: arm64
+Version: 0.4.0-1+erhai1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: hexagonrpc
+Maintainer: DebianOnMobile Maintainers <debian-on-mobile-maintainers@alioth-lists.debian.net>
+Installed-Size: 82
+Depends: libc6 (>= 2.38)
+Filename: pool/main/libhexagonrpc0.4_0.4.0-1+erhai1_arm64.deb
+Size: 7028
+MD5sum: 502485ec25841ea4fa627fd52dbc8d18
+SHA1: e32b620663ff9e2e67197b45443ffb19fb1f5ef0
+SHA256: b5dadb160ec60b3fb726b333a06e6f6130f8d4485ab76c58d545c07e63d87471
+SHA512: 9aecbe5e2efae62174388e173e0402b0560495d5e3d82ea557415d6061f01989250d9bdebd0e31562c4a548707edd80fd080d5c01617ce358f581895c03a07d5
+Homepage: https://github.com/linux-msm/hexagonrpc
+Description: Implementation of the FastRPC procotol -- shared library
+ Qualcomm processors include Digital Signal Processors (DSP) which can be
+ accessed from Linux using the FastRPC protocol. This protocol is used to:
+  * serve remote files to the DSPs
+  * call functions to offload work to the DSPs
+ .
+ This package contains the shared library implementing the FastRPC
+ protocol.
+
+Package: libpipewire-0.3-0t64
+Architecture: arm64
+Version: 1.6.2-1ubuntu1.3+erhai1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: pipewire
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
+Installed-Size: 946
+Provides: libpipewire-0.3-0 (= 1.6.2-1ubuntu1.3+erhai1)
+Depends: libspa-0.2-modules (= 1.6.2-1ubuntu1.3+erhai1), libc6 (>= 2.38)
+Recommends: libpipewire-0.3-common
+Suggests: pipewire (= 1.6.2-1ubuntu1.3+erhai1)
+Breaks: libpipewire-0.3-0 (<< 1.6.2-1ubuntu1.3+erhai1)
+Replaces: libpipewire-0.3-0
+Filename: pool/main/libpipewire-0.3-0t64_1.6.2-1ubuntu1.3+erhai1_arm64.deb
+Size: 297254
+MD5sum: d26b06b482c3b5412e46fdae127bf856
+SHA1: 477ed55e3f12a88fc0483650195dec5a61b26f61
+SHA256: b1bbb4499d86823428841ea8b39eb15f82d69e18c7bdece8460c37c7c17bf564
+SHA512: 8bd63fcdd1163a87c6bb177b9e226e978412ad779765d106b1a7418b553fa612920e00d9b1641c4fd96b1d727115c0bf72161d41106562eece509184ec313208
+Homepage: https://pipewire.org/
+Description: libraries for the PipeWire multimedia server
+ PipeWire is a server and user space API to deal with multimedia
+ pipelines. This includes:
+ .
+  - Making available sources of audio and video (such as from a capture devices
+    or application provided streams) and multiplexing this with clients.
+  - Accessing sources of audio and video for consumption.
+  - Generating graphs for audio and video processing.
+
+Package: libpipewire-0.3-common
+Architecture: all
+Version: 1.6.2-1ubuntu1.3+erhai1
+Multi-Arch: foreign
+Priority: optional
+Section: libs
+Source: pipewire
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
+Installed-Size: 709
+Filename: pool/main/libpipewire-0.3-common_1.6.2-1ubuntu1.3+erhai1_all.deb
+Size: 93862
+MD5sum: 3e8dd3d8a2b99e658dc69fc4c4606b97
+SHA1: b472007e29a3b7d77ee924110077100323e38e49
+SHA256: e548f582a57421ed02bfb88671a2b1bc69615fcadb98cb88bb5e2c5b05c62a12
+SHA512: 8dfb31852b2a5b1226e6fadd33a3bff2c526e01aad1cec949bbf422f014dbba98cd53c61920ae6d84cd69c3b0c12e00b775299307eb05540ceec9e5329635ce7
+Homepage: https://pipewire.org/
+Description: libraries for the PipeWire multimedia server - common files
+ PipeWire is a server and user space API to deal with multimedia
+ pipelines. This includes:
+ .
+  - Making available sources of audio and video (such as from a capture devices
+    or application provided streams) and multiplexing this with clients.
+  - Accessing sources of audio and video for consumption.
+  - Generating graphs for audio and video processing.
+ .
+ This package is needed for the runtime libraries to display messages in
+ languages other than English.
+
+Package: libpipewire-0.3-modules
+Architecture: arm64
+Version: 1.6.2-1ubuntu1.3+erhai1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: pipewire
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
+Installed-Size: 5406
+Depends: libapparmor1 (>= 2.7.0~beta1+bzr1772), libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libglib2.0-0t64 (>= 2.76.0), libopus0 (>= 1.3.1-2~), libpipewire-0.3-0t64 (= 1.6.2-1ubuntu1.3+erhai1), libpulse0 (>= 0.99.1), libroc0.4 (>= 0.4.0), libselinux1 (>= 3.1~), libsnapd-glib-2-1 (>= 1.59), libssl3t64 (>= 3.0.0)
+Suggests: libpipewire-0.3-modules-extra (>= 1.4.5-1ubuntu2)
+Breaks: pipewire (<< 0.3.5)
+Replaces: pipewire (<< 0.3.5)
+Filename: pool/main/libpipewire-0.3-modules_1.6.2-1ubuntu1.3+erhai1_arm64.deb
+Size: 860290
+MD5sum: 8cae5313c1a54dc112e6240a5c22e6a8
+SHA1: ec1b5cf291fed1589c591d1f4fa39ce361db59cf
+SHA256: 34dc8b3dd8c81fa80b6c0b6995210c567a6cd4b7ba3937f4d0dabcfe2783b0df
+SHA512: 9b5a9a57557fa7598f86f85afa4d55808fb79bf61cb1d2cad24bfcb31f6c2a14fd4a88953450e4957b28b5225dce0cbdfd6ee39258a277f3a0f534b7b7d376e7
+Homepage: https://pipewire.org/
+Description: libraries for the PipeWire multimedia server - modules
+ PipeWire is a server and user space API to deal with multimedia
+ pipelines. This includes:
+ .
+  - Making available sources of audio and video (such as from a capture devices
+    or application provided streams) and multiplexing this with clients.
+  - Accessing sources of audio and video for consumption.
+  - Generating graphs for audio and video processing.
+ .
+ This package contains modules used by the PipeWire server and by clients,
+ and should not normally be depended on directly. PipeWire clients should
+ depend on the pipewire package instead.
+
+Package: libspa-0.2-bluetooth
+Architecture: arm64
+Version: 1.6.2-1ubuntu1.3+erhai1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: pipewire
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
+Installed-Size: 1803
+Depends: libspa-0.2-modules (= 1.6.2-1ubuntu1.3+erhai1), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libfreeaptx0 (>= 0.1.1), libglib2.0-0t64 (>= 2.83.0), liblc3-1 (>= 1.0.1), libldacbt-abr2 (>= 2.0.2), libldacbt-enc2 (>= 2.0.2), libopus0 (>= 1.1), libsbc1 (>= 2.1), libusb-1.0-0 (>= 2:1.0.16)
+Filename: pool/main/libspa-0.2-bluetooth_1.6.2-1ubuntu1.3+erhai1_arm64.deb
+Size: 447558
+MD5sum: a5981f2a1fea09f1b30053b1d922ac28
+SHA1: fd5c421ac4e0acd95998ea4dc78192de0258abd4
+SHA256: e714ad0a34a8c3905493d93e552fd1133b638f0dd444932f84cda11755bb0671
+SHA512: 61e315f7e5e4fd88762abdab24b482bcf4f5af16cc74afd6bb2e658270190e93e0db0b325e99dc183c3bc3adaf28a7cc873816b9672807dd40a2c158686785a2
+Homepage: https://pipewire.org/
+Description: libraries for the PipeWire multimedia server - bluetooth plugins
+ PipeWire is a server and user space API to deal with multimedia
+ pipelines. This includes:
+ .
+  - Making available sources of audio and video (such as from a capture devices
+    or application provided streams) and multiplexing this with clients.
+  - Accessing sources of audio and video for consumption.
+  - Generating graphs for audio and video processing.
+ .
+ This package contains a plugin to make Bluetooth audio devices such as
+ speakers and headsets available to the PipeWire server.
+
+Package: libspa-0.2-libcamera
+Architecture: arm64
+Version: 1.6.2-1ubuntu1.3+erhai1
+Multi-Arch: same
+Priority: optional
+Section: video
+Source: pipewire
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
+Installed-Size: 158
+Provides: pipewire-libcamera
+Depends: libspa-0.2-modules (= 1.6.2-1ubuntu1.3+erhai1), libc6 (>= 2.32), libcamera0.8 (>= 0.8.0), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 14)
+Breaks: pipewire-libcamera (<< 0.3.72-1~)
+Replaces: pipewire-libcamera (<< 0.3.72-1~)
+Filename: pool/main/libspa-0.2-libcamera_1.6.2-1ubuntu1.3+erhai1_arm64.deb
+Size: 67482
+MD5sum: ecb5840d6e80304abe3a07063ac9bcf8
+SHA1: 932af2630e0822ef04e373fa30f88db4502b9fba
+SHA256: 49e87507e9ae353afe0988a2ef6a8e896716722b0f5425dfd004c4c26ec7c2f8
+SHA512: bd0e9d25101c9335e4a74dff5b1e510e8afbb9ccf0143f6bf84773649af083a575df070c71be33a0362c9e189635c078658947637670103efbbe292b969eda0b
+Homepage: https://pipewire.org/
+Description: libraries for the PipeWire multimedia server - libcamera plugin
+ PipeWire is a server and user space API to deal with multimedia
+ pipelines. This includes:
+ .
+  - Making available sources of audio and video (such as from a capture devices
+    or application provided streams) and multiplexing this with clients.
+  - Accessing sources of audio and video for consumption.
+  - Generating graphs for audio and video processing.
+ .
+ This package contains a plugin to make camera devices available to the
+ PipeWire server.
+
+Package: libspa-0.2-modules
+Architecture: arm64
+Version: 1.6.2-1ubuntu1.3+erhai1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: pipewire
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
+Installed-Size: 4335
+Depends: libasound2t64 (>= 1.2.10), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libfftw3-single3 (>= 3.3.10), libgcc-s1 (>= 3.3.1), libsndfile1 (>= 1.0.20), libstdc++6 (>= 12), libsystemd0, libudev1 (>= 183), libwebrtc-audio-processing-1-3 (>= 1.3)
+Breaks: pipewire (<< 0.3.5)
+Replaces: pipewire (<< 0.3.5)
+Filename: pool/main/libspa-0.2-modules_1.6.2-1ubuntu1.3+erhai1_arm64.deb
+Size: 1076340
+MD5sum: 98be27a07f29c95592e32b7ffbb627b4
+SHA1: cab50360be61b1d375e61c52d8ba7a78775560c6
+SHA256: 411ae99f9b63830318fc6a6921824cc43ee2c1945fdc1f9858b1908cc3adda5a
+SHA512: 07612b5501b9c942dbeeda1b3d93744763909c96d20a784d9b616be4ec91ce34392680c11afc7720c6df778999ef17650bfbbc27fb93cf242505ef08c6bcf90c
+Homepage: https://pipewire.org/
+Description: libraries for the PipeWire multimedia server Simple Plugin API - modules
+ PipeWire is a server and user space API to deal with multimedia
+ pipelines. This includes:
+ .
+  - Making available sources of audio and video (such as from a capture devices
+    or application provided streams) and multiplexing this with clients.
+  - Accessing sources of audio and video for consumption.
+  - Generating graphs for audio and video processing.
+ .
+ This package contains core support modules used in the Simple Plugin API,
+ together with test and utility modules that do not introduce additional
+ dependencies. It should not normally be depended on directly: PipeWire
+ clients should depend on the pipewire package instead.
+
+Package: libssc2
+Architecture: arm64
+Version: 0.4.3-0+erhai1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libssc
+Maintainer: erhai <erhai@localhost>
+Installed-Size: 143
+Depends: libc6 (>= 2.17), libglib2.0-0t64 (>= 2.80.0), libprotobuf-c1 (>= 1.0.1), libqmi-glib5 (>= 1.34.0), libqmi-proxy, libqrtr-glib0 (>= 1.0.0)
+Filename: pool/main/libssc2_0.4.3-0+erhai1_arm64.deb
+Size: 23306
+MD5sum: 417f83a55825f3b633687db1df7261f4
+SHA1: 44f23c57451fc01f5a13f026bfb27e931abc5dbb
+SHA256: 8b48717fd971c323ef7190ee8a66e6453c9c9dcc2e78833aae694dd5c01563b2
+SHA512: cd9eebf8418ab61a806ace1064c8bd3de1b405acd3e87e436086b7e6c820e946c88db2824487d41e3a7573ac6d032f4772df75b225ee72ed56c6e39020444635
+Homepage: https://codeberg.org/DylanVanAssche/libssc
+Description: Qualcomm Sensor Core client library
+ Reads the sensors behind the Qualcomm Sensor Core (SSC) on the DSP over
+ QMI: accelerometer, gyroscope, magnetometer, light and proximity.
+
+Package: linux-image-7.4.0-rc2-erhai5
+Architecture: arm64
+Version: 7.4.0~rc2-erhai5
+Priority: optional
+Section: kernel
+Maintainer: JohnTheFarm3r <104281500+JohnTheFarm3r@users.noreply.github.com>
+Installed-Size: 122036
+Depends: kmod
+Filename: pool/main/linux-image-7.4.0-rc2-erhai5_7.4.0~rc2-erhai5_arm64.deb
+Size: 23050320
+MD5sum: 311cf86a9b1f5bd7f33820a9b6f874a1
+SHA1: 39037f383b884340382f608bff6d9624bafddf50
+SHA256: da5828a76655877ea4d7f0d113fc93fb13a7b2b0ae1dde7b2ac231eef0b51570
+SHA512: 9e321013881f258eada004d8281e5b6c315d7803fc3beea7910bdebfbc31fb10ac4ada6505b15ec50633cc9d84dc7196f0b470343f0ec955e357255e553a59ff
+Description: Linux kernel 7.4.0-rc2-erhai5 for the OnePlus Pad 3
+ The kernel modules and image. It starts once the boot images built for
+ it are flashed with fastboot, see erhai-kernel.
+
+Package: linux-image-erhai
+Architecture: arm64
+Version: 7.4.0~rc2-erhai5
+Priority: optional
+Section: kernel
+Maintainer: JohnTheFarm3r <104281500+JohnTheFarm3r@users.noreply.github.com>
+Installed-Size: 4
+Depends: linux-image-7.4.0-rc2-erhai5 (= 7.4.0~rc2-erhai5)
+Filename: pool/main/linux-image-erhai_7.4.0~rc2-erhai5_arm64.deb
+Size: 816
+MD5sum: 42c8a7477d9fc9db0e13069ec7b2f2da
+SHA1: 84e4318bb0c887f38317e55ae7e689249a871279
+SHA256: d03cf74d80fe06cab73f3409539e0ed1b4133991b9bd501105e17538cb857582
+SHA512: 3ac2c0a8757877a45c3b3bec928d6efc9d848f28ca0ff31a1bcfb21c7f638c54d20610ebd1e495c3004724935c4c889bf75bf7ea32882f43343611a5406ae4e8
+Description: Linux kernel for the OnePlus Pad 3
+ Depends on the newest kernel, so that it is installed with the updates.
+
+Package: mesa-libgallium
+Architecture: arm64
+Version: 26.3.1-1+erhai1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: mesa
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 51534
+Provides: libglapi-mesa, mesa-va-drivers, mesa-vdpau-drivers, va-driver
+Depends: libc6 (>= 2.43), libdrm-amdgpu1 (>= 2.4.134-3~), libdrm2 (>= 2.4.134-3~), libelf1t64 (>= 0.142), libexpat1 (>= 2.0.1), libgcc-s1 (>= 3.0), libllvm22 (>= 1:22.1.0), libsensors5 (>= 1:3.5.0), libstdc++6 (>= 11), libx11-xcb1, libxcb-dri3-0 (>= 1.13), libxcb-present0, libxcb-randr0, libxcb-sync1, libxcb-xfixes0, libxcb1 (>= 1.9.2), libxshmfence1, libzstd1 (>= 1.5.5), zlib1g (>= 1:1.2.3.4)
+Breaks: mesa-va-drivers (<< 25.2.8-3), mesa-vdpau-drivers (<< 25.2.8-3)
+Replaces: mesa-va-drivers (<< 25.2.8-3), mesa-vdpau-drivers (<< 25.2.8-3)
+Enhances: libva2
+Filename: pool/main/mesa-libgallium_26.3.1-1+erhai1_arm64.deb
+Size: 12941246
+MD5sum: d5bdb878938b1d04cc993e8e38460161
+SHA1: a50eb8f4725f8f668380a76ceb782642476c3d23
+SHA256: 2b41dfbb0d6aa749590c04bd62b4e94d5071894933db43d08a74a8844138e97d
+SHA512: 1082485dd0d623731c0db75a593c08961281c4615fb679ddccdb3fb40904d28d1a147b999ada973ff6799b1694d2c5c657dcd1a1d2e90c454fa0ab5764a2761f
+Homepage: https://mesa3d.org/
+Description: shared infrastructure for Mesa drivers
+ This package contains libgallium, a private library shared between
+ multiple Mesa drivers. This library is an implementation detail of Mesa
+ and should not be used directly by user code.
+
+Package: mesa-opencl-icd
+Architecture: arm64
+Version: 26.3.1-1+erhai1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: mesa
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 48718
+Provides: opencl-icd
+Depends: libclc-22, ocl-icd-libopencl1 | libopencl1, libc6 (>= 2.38), libclang-cpp22 (>= 1:22.1.2), libdrm-amdgpu1 (>= 2.4.134-3~), libdrm2 (>= 2.4.134-3~), libelf1t64 (>= 0.142), libexpat1 (>= 2.0.1), libgcc-s1 (>= 4.2), libllvm22 (>= 1:22.1.0), libllvmspirvlib22.1, libstdc++6 (>= 11), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.2.3.4)
+Filename: pool/main/mesa-opencl-icd_26.3.1-1+erhai1_arm64.deb
+Size: 12008174
+MD5sum: 56a3ac8a78a150e3f6cbdfb26e3cc828
+SHA1: 3dee4788251ee8fa35daf618106f273eef838a1e
+SHA256: 28a139ce68d74197822ed607637871b9c30a953ced66ab80279dd44849a582bf
+SHA512: e34c7d2515bceba6db711acb7f83381643afa6dfa0ddc57fffa8f9c300282fab83b418f6bde2a42f88dba66693bfe8cf52249101d991a7858c01450b2a08d328
+Homepage: https://mesa3d.org/
+Description: free implementation of the OpenCL API -- ICD runtime
+ This package contains the mesa implementation of the OpenCL (Open Compute
+ Language) library, which is intended for use with an ICD loader. OpenCL
+ provides a standardized interface for computational analysis on graphical
+ processing units.
+
+Package: mesa-vulkan-drivers
+Architecture: arm64
+Version: 26.3.1-1+erhai1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: mesa
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 151507
+Provides: vulkan-icd
+Depends: libvulkan1, libc6 (>= 2.43), libdisplay-info3 (>= 0.3.0), libdrm-amdgpu1 (>= 2.4.134-3~), libdrm2 (>= 2.4.134-3~), libelf1t64 (>= 0.142), libexpat1 (>= 2.0.1), libgcc-s1 (>= 4.2), libllvm22 (>= 1:22.1.0), libpng16-16t64 (>= 1.6.46), libstdc++6 (>= 13.1), libwayland-client0 (>= 1.24.0), libx11-xcb1, libxcb-dri3-0 (>= 1.17.0), libxcb-present0 (>= 1.17.0), libxcb-randr0 (>= 1.13), libxcb-shm0, libxcb-sync1, libxcb-xfixes0, libxcb1 (>= 1.9.2), libxshmfence1, libzstd1 (>= 1.5.5), zlib1g (>= 1:1.2.3.4)
+Filename: pool/main/mesa-vulkan-drivers_26.3.1-1+erhai1_arm64.deb
+Size: 24978356
+MD5sum: 3a1f2aff8b0556e30997f5a1bad7548d
+SHA1: cf66bd8f2727d59e92f163b8d0a47ce8ce4eb493
+SHA256: 76ab35d384978ab5ce2f3f1f402eeb0bef530fcfa95e9c2738fadf413b61b283
+SHA512: 91e334a3376a76981dfd6796e9383588858990b12e704bddc9628aac390a0bb69a5538bbde8b84c206f7d2ae883e5a4b4122761ea729aec7d275a13f70c076d0
+Homepage: https://mesa3d.org/
+Description: Mesa Vulkan graphics drivers
+ Vulkan is a low-overhead 3D graphics and compute API. This package
+ includes Vulkan drivers provided by the Mesa project.
+
+Package: pipewire-alsa
+Architecture: arm64
+Version: 1.6.2-1ubuntu1.3+erhai1
+Multi-Arch: same
+Priority: optional
+Section: sound
+Source: pipewire
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
+Installed-Size: 236
+Depends: pipewire (= 1.6.2-1ubuntu1.3+erhai1), libasound2t64 (>= 1.2.15), libc6 (>= 2.38), libpipewire-0.3-0t64 (= 1.6.2-1ubuntu1.3+erhai1)
+Conflicts: pulseaudio
+Breaks: pipewire-audio-client-libraries (<< 0.3.54-1~)
+Replaces: pipewire-audio-client-libraries (<< 0.3.54-1~)
+Filename: pool/main/pipewire-alsa_1.6.2-1ubuntu1.3+erhai1_arm64.deb
+Size: 59000
+MD5sum: f7a275fd18c6a275b58fdfff37a046c4
+SHA1: 97826bfb3a65de38274f09d8a0d800fd967d24b6
+SHA256: 7a479315089311833ea234d7cbc2e1382e690cff219783b612137ca880e09633
+SHA512: 8cda028dd7bc322f2d3bb1b2bf2dc34489e7449d881c5816359d92265ccc43f2dab95bbe5c74d20b879dece0c55750d2ccddd4e607072c9f2d1281156bb72a50
+Homepage: https://pipewire.org/
+Description: PipeWire ALSA plugin, for ALSA applications to output via PipeWire
+ PipeWire is a server and user space API to deal with multimedia
+ pipelines. This includes:
+ .
+  - Making available sources of audio and video (such as from a capture devices
+    or application provided streams) and multiplexing this with clients.
+  - Accessing sources of audio and video for consumption.
+  - Generating graphs for audio and video processing.
+ .
+ This package contains a plugin for ALSA applications to output via PipeWire.
+
+Package: pipewire-audio
+Architecture: all
+Version: 1.6.2-1ubuntu1.3+erhai1
+Priority: optional
+Section: sound
+Source: pipewire
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
+Installed-Size: 23
+Depends: libspa-0.2-bluetooth, pipewire-alsa, pipewire-pulse, wireplumber (>= 0.5.0)
+Conflicts: pulseaudio, pulseaudio-module-bluetooth
+Replaces: pulseaudio, pulseaudio-module-bluetooth
+Filename: pool/main/pipewire-audio_1.6.2-1ubuntu1.3+erhai1_all.deb
+Size: 12384
+MD5sum: e284dc05b557fdf6fb8ba6faa7f2a121
+SHA1: 1ab20e22b5961df538ed1ab5431f22aad88b5f9f
+SHA256: 0fe19309da351c0db1d89bcc20e15fc173549543a3a031d0195257d4ee293cd8
+SHA512: c93c697a01ca45c97a5d0ee4a7a01123e1c36151e05c2c22ae3a8aceaecff8e9e3f0225dfa2393c53d85f469fe96fdf14437c6a5b8c97bb5d82b16f9df6e2d62
+Homepage: https://pipewire.org/
+Description: recommended set of PipeWire packages for a standard audio desktop use
+ PipeWire is a server and user space API to deal with multimedia
+ pipelines. This includes:
+ .
+  - Making available sources of audio and video (such as from a capture devices
+    or application provided streams) and multiplexing this with clients.
+  - Accessing sources of audio and video for consumption.
+  - Generating graphs for audio and video processing.
+ .
+ This metapackage depends on a recommended set of pipewire packages
+ for a standard audio desktop use.
+
+Package: pipewire-bin
+Architecture: arm64
+Version: 1.6.2-1ubuntu1.3+erhai1
+Multi-Arch: foreign
+Priority: optional
+Section: video
+Source: pipewire
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
+Installed-Size: 2854
+Depends: libpipewire-0.3-modules (= 1.6.2-1ubuntu1.3+erhai1), libasound2t64 (>= 1.2.6), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libncursesw6 (>= 6), libpipewire-0.3-0t64 (= 1.6.2-1ubuntu1.3+erhai1), libreadline8t64 (>= 6.0), libsndfile1 (>= 1.0.20), libtinfo6 (>= 6)
+Recommends: dbus-user-session, rtkit, wireplumber
+Breaks: pipewire (<< 0.3.5)
+Replaces: pipewire (<< 0.3.5)
+Filename: pool/main/pipewire-bin_1.6.2-1ubuntu1.3+erhai1_arm64.deb
+Size: 644298
+MD5sum: 254d2777598d787c1d5a743a91e21274
+SHA1: 006197f09883b765c3e9ea70fd799731c4a10380
+SHA256: 093c350b795db7dbf698369b08d069e2e6733a6e8b9e3781817fc59a735bdf5e
+SHA512: b71f5c419c472e916e95fa45f438874f5bb80c11feb1cf19715913ea9a840b811eee5581bcd714351cfb839eded6513cd1a0df5d890edfa91a29ca1bf8a9f72b
+Homepage: https://pipewire.org/
+Description: PipeWire multimedia server - programs
+ PipeWire is a server and user space API to deal with multimedia
+ pipelines. This includes:
+ .
+  - Making available sources of audio and video (such as from a capture devices
+    or application provided streams) and multiplexing this with clients.
+  - Accessing sources of audio and video for consumption.
+  - Generating graphs for audio and video processing.
+ .
+ This package contains the server and command-line utilities, and should
+ not normally be depended on directly. PipeWire clients should depend on
+ the pipewire package instead.
+
+Package: pipewire-pulse
+Architecture: arm64
+Version: 1.6.2-1ubuntu1.3+erhai1
+Multi-Arch: foreign
+Priority: optional
+Section: sound
+Source: pipewire
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
+Installed-Size: 55
+Depends: pipewire (= 1.6.2-1ubuntu1.3+erhai1), dconf-gsettings-backend | gsettings-backend
+Recommends: wireplumber
+Suggests: libspa-0.2-bluetooth, pulseaudio-utils
+Conflicts: pulseaudio-module-gsettings
+Breaks: pipewire-bin (<< 0.3.27-2)
+Replaces: pipewire-bin (<< 0.3.27-2)
+Filename: pool/main/pipewire-pulse_1.6.2-1ubuntu1.3+erhai1_arm64.deb
+Size: 17804
+MD5sum: b8f43f31e1ca35201d973602e008c6e1
+SHA1: 4431423360c90f310ef4e6abaff4ce0397b5608e
+SHA256: 3330bb7b8645f067be6679feb8ea3661bb12ac449435e38f0da0132de1a11511
+SHA512: 255e055b60c91928357c3cb733fb35bff35577536ae23c3e3342be5b6bbb2ba8d6800ac69f8848b668c401a17f091305371c88f3d06e2a9c64612434c39fb58c
+Homepage: https://pipewire.org/
+Description: PipeWire PulseAudio daemon
+ PipeWire is a server and user space API to deal with multimedia
+ pipelines. This includes:
+ .
+  - Making available sources of audio and video (such as from a capture devices
+    or application provided streams) and multiplexing this with clients.
+  - Accessing sources of audio and video for consumption.
+  - Generating graphs for audio and video processing.
+ .
+ This package contains the PulseAudio replacement daemon.
+
+Package: pipewire
+Architecture: arm64
+Version: 1.6.2-1ubuntu1.3+erhai1
+Multi-Arch: same
+Priority: optional
+Section: video
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
+Installed-Size: 141
+Depends: libpipewire-0.3-modules (= 1.6.2-1ubuntu1.3+erhai1), pipewire-bin (= 1.6.2-1ubuntu1.3+erhai1), systemd | systemd-standalone-sysusers | systemd-sysusers
+Filename: pool/main/pipewire_1.6.2-1ubuntu1.3+erhai1_arm64.deb
+Size: 116904
+MD5sum: 1cb9d15b75ebfb83ec10cf37a4382bb1
+SHA1: d774cce0298dc47bb6eb43d19c8faca148f9dca4
+SHA256: 22a4d1e668ace9150f7edfbb83f4679c34f8ff5ce4994f3c74f9b3e587c610c9
+SHA512: b2fbd326ef2fc5ec55b666583ea2ca9405300329e229bdc3bf8978276dea0fb394da7da4ecf92ed26c426b77dd63cfeb5dbf36053610212e717549d497d86cb5
+Homepage: https://pipewire.org/
+Description: audio and video processing engine multimedia server
+ PipeWire is a server and user space API to deal with multimedia
+ pipelines. This includes:
+ .
+  - Making available sources of audio and video (such as from a capture devices
+    or application provided streams) and multiplexing this with clients.
+  - Accessing sources of audio and video for consumption.
+  - Generating graphs for audio and video processing.
+ .
+ This metapackage makes PipeWire available for programs of the same
+ architecture, and provides the systemd user service necessary to run
+ pipewire on-demand.
+
+Package: qbootctl
+Architecture: arm64
+Version: 0.2.2-1build1+erhai1
+Multi-Arch: foreign
+Priority: optional
+Section: utils
+Maintainer: DebianOnMobile Maintainers <debian-on-mobile-maintainers@alioth-lists.debian.net>
+Installed-Size: 89
+Depends: libc6 (>= 2.34)
+Filename: pool/main/qbootctl_0.2.2-1build1+erhai1_arm64.deb
+Size: 18056
+MD5sum: 42766fbec5018a3e56c624bf0c4b8b99
+SHA1: c44493430c6bb54438d1a07cd22e76a100a5559a
+SHA256: 677d3710db78ea1261589e12fe56b91803189fbc86fe89965b51613edf71c533
+SHA512: bb2c99a74210eb0c879eb9ca2382279de0b4a9be300e74413b33f1ce916fa968165afdd0a2f7484db627aa41c0b6012ffae1621f4d1be641839ff08989b4b94c
+Homepage: https://github.com/linux-msm/qbootctl
+Description: utility to control Qualcomm A/B boot slots
+ Qbootctl is a CLI tool for manipulating A/B slots on Android devices.
+ It is a port of the original Android bootctrl HAL developed by
+ Qualcomm, modified to build on Linux and provide a friendly CLI
+ interface.
+ .
+ This utility is used to switch between A/B boot slots on Qualcomm
+ platforms and also to mark the current boot attempt as successful
+ (or not).
+
