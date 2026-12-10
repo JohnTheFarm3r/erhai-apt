@@ -1,24 +1,24 @@
 Architectures: arm64
 Codename: resolute
 Components: main
-Date: Thu, 10 Dec 2026 13:44:50 +0000
+Date: Thu, 10 Dec 2026 23:42:25 +0000
 Description: OnePlus Pad 3 Ubuntu
 Label: erhai
 Origin: erhai
 Suite: resolute
 MD5Sum:
- 4b2f740a36f58b556da61ef6ffadabc9            63525 main/binary-arm64/Packages
- d68ed4666e93678c5a665ebcb8d45ce5            18033 main/binary-arm64/Packages.gz
- c27a7e1d7d14f39826c4bcc2f9322543            16164 main/binary-arm64/Packages.xz
+ 3e8152177106e5f9545a56dfe67356be            73109 main/binary-arm64/Packages
+ 502f993b3d7ff68862ac9d9346d7dcba            21018 main/binary-arm64/Packages.gz
+ 64e2f91654fe93345ba4b2cb74472c2b            18800 main/binary-arm64/Packages.xz
 SHA1:
- b3d73c3b7555a92a924b9dafd434b690bc4f787d            63525 main/binary-arm64/Packages
- 2bfdcbc901fd28c85760c6b3971370a9136d900e            18033 main/binary-arm64/Packages.gz
- 7e4de46679a9f9e5c8afa802b94237048ef1db57            16164 main/binary-arm64/Packages.xz
+ c8e2a700a3e9d33fd12b2995d09d56a4d8f11501            73109 main/binary-arm64/Packages
+ 71b37bc8936aab145ab4dee0592cf0aaace56b6e            21018 main/binary-arm64/Packages.gz
+ 076af5aa912309d65d9c998d8224bb778e2a6378            18800 main/binary-arm64/Packages.xz
 SHA256:
- 4829e2f32888034a1985befd09b450fcad5b6bdd4a10ecdb57ba57b2b4b34718            63525 main/binary-arm64/Packages
- 80e71062358174a2a13261c24977146c2ef6405149da7e4d1685992fc4d1b2fe            18033 main/binary-arm64/Packages.gz
- 743d5445da35fa6af57702f33caa4bcd18a10fd66700c6c2cd0019c52d41294e            16164 main/binary-arm64/Packages.xz
+ 9f998859095d87a94651dc6af3d797a1ad74890b261854c9ab48c675add5fbe6            73109 main/binary-arm64/Packages
+ d9dec35f328632f4ebec815a9c8d1c5bb532e46129e0dfae1aa5916ef2003754            21018 main/binary-arm64/Packages.gz
+ fe86d8efa0fa2180d0bd1fb49e822c6b8909c73cc793d564e42f3bab273a0b34            18800 main/binary-arm64/Packages.xz
 SHA512:
- c2926b4a0003a704c7a344ba3d2fe2d705e2040852c58e02b0c6de544c7f6f363aae88ebbbf039ea4b3f66a6292d3fe6c7c258359a66c33a781a556d632219c1            63525 main/binary-arm64/Packages
- 58f3039e7fb8668cf92e09d2c13f507fc8f9858b78a0cc9243720dc64eda78b6b297a8c87b22f4ed3e432036431537b4ebea4177907f133bce713c3e372360f5            18033 main/binary-arm64/Packages.gz
- b53497e0d61d1aa36ca4b74313ae09bb8808676eacf5bda0f98d9b334b9e6236d99269bef1f806846ac140a32b9992a6e37cb6e2fbd34b63909d6f94720bcd47            16164 main/binary-arm64/Packages.xz
+ 625ffc2f328473c0ad6e0b58ecbc9bbc4eb96af27297b9862369c84b3eb629aa8295aa5f724ce54e7de99cfc7a6b755a302b76f1e7cb1cb3662e6abfd1a514ae            73109 main/binary-arm64/Packages
+ b278d2349377bc1c55ab0e07d9158945635ff043a5a081f4566d90a2a9409004a7f993ffa77710454ff4e36bf8a2caaf911abfe249c0517eaddb2badd7249dc9            21018 main/binary-arm64/Packages.gz
+ 1302ef7ae05e61065ed12b5c0993755de19a6dc67b7b67bcb50ab238d9f09fb3cbe36350e22be46c1064203c50b1fd0fcc6c62d780979eddd60dcea29ec60ade            18800 main/binary-arm64/Packages.xz
