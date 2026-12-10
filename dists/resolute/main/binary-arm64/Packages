@@ -25,11 +25,11 @@ Maintainer: JohnTheFarm3r <104281500+JohnTheFarm3r@users.noreply.github.com>
 Installed-Size: 512
 Depends: erhai-repo (= 1), erhai-face-models (= 1), linux-image-erhai (= 7.4.0~rc2-erhai6), libnotify-bin, erhai-motion (= 1.1+erhai1), erhai-speakers (= 1.0+erhai1), gnome-control-center (= 1:50.3-0ubuntu0.2+erhai1), gnome-control-center-data (= 1:50.3-0ubuntu0.2+erhai1), gnome-control-center-faces (= 1:50.3-0ubuntu0.2+erhai1), gnome-settings-daemon (= 50.0-1ubuntu1+erhai1), gnome-settings-daemon-common (= 50.0-1ubuntu1+erhai1), gstreamer1.0-libcamera (= 0.8.0-1+erhai1), gstreamer1.0-pipewire (= 1.6.2-1ubuntu1.3+erhai1), hexagonrpcd (= 0.4.0-1+erhai1), iio-sensor-proxy (= 3.9-0+erhai1), libcamera-ipa (= 0.8.0-1+erhai1), libcamera-v4l2 (= 0.8.0-1+erhai1), libcamera0.8 (= 0.8.0-1+erhai1), libdrm-amdgpu1 (= 2.4.134-3+erhai1), libdrm-common (= 2.4.134-3+erhai1), libdrm2 (= 2.4.134-3+erhai1), libegl-mesa0 (= 26.3.1-1+erhai1), libfastrpc1 (= 0.0.1+git20261113-0+erhai1), libgbm1 (= 26.3.1-1+erhai1), libgl1-mesa-dri (= 26.3.1-1+erhai1), libglx-mesa0 (= 26.3.1-1+erhai1), libhexagonrpc0.4 (= 0.4.0-1+erhai1), libpipewire-0.3-0t64 (= 1.6.2-1ubuntu1.3+erhai1), libpipewire-0.3-common (= 1.6.2-1ubuntu1.3+erhai1), libpipewire-0.3-modules (= 1.6.2-1ubuntu1.3+erhai1), libspa-0.2-bluetooth (= 1.6.2-1ubuntu1.3+erhai1), libspa-0.2-libcamera (= 1.6.2-1ubuntu1.3+erhai1), libspa-0.2-modules (= 1.6.2-1ubuntu1.3+erhai1), libssc2 (= 0.4.3-0+erhai1), mesa-libgallium (= 26.3.1-1+erhai1), mesa-opencl-icd (= 26.3.1-1+erhai1), mesa-vulkan-drivers (= 26.3.1-1+erhai1), pipewire (= 1.6.2-1ubuntu1.3+erhai1), pipewire-alsa (= 1.6.2-1ubuntu1.3+erhai1), pipewire-audio (= 1.6.2-1ubuntu1.3+erhai1), pipewire-bin (= 1.6.2-1ubuntu1.3+erhai1), pipewire-pulse (= 1.6.2-1ubuntu1.3+erhai1), qbootctl (= 0.2.2-1build1+erhai1)
 Filename: pool/main/erhai-desktop_1.0.3_arm64.deb
-Size: 30460
-MD5sum: 2d32ac99d9017800464848c6f4f0d58b
-SHA1: 387623971ce10f80eecfa0d86fd5079a190e0767
-SHA256: afa0d407e72eeceadf2423d88e9bbdfc72e6cede5afd06afa199fe4508ca1669
-SHA512: 05722172f4ff566dc9844c5f5c1d78dcd9b01bd2d7f2d100b9dac99e6c9a0b2309c2fabd1ad87eb94bc4fad229f8224993daabb65682bb8455fd8203fa4ac67d
+Size: 30512
+MD5sum: f104a458cca4d0be01fb0981d61dbecb
+SHA1: adaa0556b2c5d220bf3acd8df37f21b125de4e06
+SHA256: 8bf8d47cbe45f25a44500ddb09e35c5f9c8df1ec8308cb2b1886ea2b02f238df
+SHA512: 0328fd1e3bd1d59882fa56d0071e2292645b60edaa2dc1423664eaf1439169759495f41ecfa805e38f5464947f52a6510bfa9cf7df4cf237ea475d5d8297fbd8
 Description: Ubuntu for the OnePlus Pad 3
  The configuration of the tablet and the exact versions of the kernel
  and the hardware packages of this release.

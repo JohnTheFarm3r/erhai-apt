@@ -15,12 +15,12 @@ sudo apt update && sudo apt install erhai-desktop
 ```
 
 Later releases come with `sudo apt update && sudo apt full-upgrade`. A new
-kernel is flashed with fastboot from a computer; `erhai-kernel` on the
-tablet gives the steps. The erhai-distro README has the details.
+kernel is flashed with fastboot from a computer, with the boot images
+attached to its erhai-distro release; `erhai-kernel` on the tablet gives
+the link and the steps. The erhai-distro README has the details.
 
 | Path | Contents |
 |---|---|
 | `dists/`, `pool/` | the packages and their signed index |
-| `boot/` | the boot images of each kernel, for flashing |
 | `erhai-repo.deb` | the package that sets the repository up |
 | `erhai-archive-keyring.gpg` | the signing key |
