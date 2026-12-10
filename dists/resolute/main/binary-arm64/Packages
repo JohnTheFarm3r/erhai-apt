@@ -16,6 +16,24 @@ Description: Ubuntu for the OnePlus Pad 3
  The configuration of the tablet and the exact versions of the kernel
  and the hardware packages of this release.
 
+Package: erhai-desktop
+Architecture: arm64
+Version: 1.0.3
+Priority: optional
+Section: metapackages
+Maintainer: JohnTheFarm3r <104281500+JohnTheFarm3r@users.noreply.github.com>
+Installed-Size: 512
+Depends: erhai-repo (= 1), erhai-face-models (= 1), linux-image-erhai (= 7.4.0~rc2-erhai6), libnotify-bin, erhai-motion (= 1.1+erhai1), erhai-speakers (= 1.0+erhai1), gnome-control-center (= 1:50.3-0ubuntu0.2+erhai1), gnome-control-center-data (= 1:50.3-0ubuntu0.2+erhai1), gnome-control-center-faces (= 1:50.3-0ubuntu0.2+erhai1), gnome-settings-daemon (= 50.0-1ubuntu1+erhai1), gnome-settings-daemon-common (= 50.0-1ubuntu1+erhai1), gstreamer1.0-libcamera (= 0.8.0-1+erhai1), gstreamer1.0-pipewire (= 1.6.2-1ubuntu1.3+erhai1), hexagonrpcd (= 0.4.0-1+erhai1), iio-sensor-proxy (= 3.9-0+erhai1), libcamera-ipa (= 0.8.0-1+erhai1), libcamera-v4l2 (= 0.8.0-1+erhai1), libcamera0.8 (= 0.8.0-1+erhai1), libdrm-amdgpu1 (= 2.4.134-3+erhai1), libdrm-common (= 2.4.134-3+erhai1), libdrm2 (= 2.4.134-3+erhai1), libegl-mesa0 (= 26.3.1-1+erhai1), libfastrpc1 (= 0.0.1+git20261113-0+erhai1), libgbm1 (= 26.3.1-1+erhai1), libgl1-mesa-dri (= 26.3.1-1+erhai1), libglx-mesa0 (= 26.3.1-1+erhai1), libhexagonrpc0.4 (= 0.4.0-1+erhai1), libpipewire-0.3-0t64 (= 1.6.2-1ubuntu1.3+erhai1), libpipewire-0.3-common (= 1.6.2-1ubuntu1.3+erhai1), libpipewire-0.3-modules (= 1.6.2-1ubuntu1.3+erhai1), libspa-0.2-bluetooth (= 1.6.2-1ubuntu1.3+erhai1), libspa-0.2-libcamera (= 1.6.2-1ubuntu1.3+erhai1), libspa-0.2-modules (= 1.6.2-1ubuntu1.3+erhai1), libssc2 (= 0.4.3-0+erhai1), mesa-libgallium (= 26.3.1-1+erhai1), mesa-opencl-icd (= 26.3.1-1+erhai1), mesa-vulkan-drivers (= 26.3.1-1+erhai1), pipewire (= 1.6.2-1ubuntu1.3+erhai1), pipewire-alsa (= 1.6.2-1ubuntu1.3+erhai1), pipewire-audio (= 1.6.2-1ubuntu1.3+erhai1), pipewire-bin (= 1.6.2-1ubuntu1.3+erhai1), pipewire-pulse (= 1.6.2-1ubuntu1.3+erhai1), qbootctl (= 0.2.2-1build1+erhai1)
+Filename: pool/main/erhai-desktop_1.0.3_arm64.deb
+Size: 30460
+MD5sum: 2d32ac99d9017800464848c6f4f0d58b
+SHA1: 387623971ce10f80eecfa0d86fd5079a190e0767
+SHA256: afa0d407e72eeceadf2423d88e9bbdfc72e6cede5afd06afa199fe4508ca1669
+SHA512: 05722172f4ff566dc9844c5f5c1d78dcd9b01bd2d7f2d100b9dac99e6c9a0b2309c2fabd1ad87eb94bc4fad229f8224993daabb65682bb8455fd8203fa4ac67d
+Description: Ubuntu for the OnePlus Pad 3
+ The configuration of the tablet and the exact versions of the kernel
+ and the hardware packages of this release.
+
 Package: erhai-face-models
 Architecture: all
 Version: 1
@@ -886,6 +904,24 @@ Description: Linux kernel 7.4.0-rc2-erhai5 for the OnePlus Pad 3
  The kernel modules and image. It starts once the boot images built for
  it are flashed with fastboot, see erhai-kernel.
 
+Package: linux-image-7.4.0-rc2-erhai6
+Architecture: arm64
+Version: 7.4.0~rc2-erhai6
+Priority: optional
+Section: kernel
+Maintainer: JohnTheFarm3r <104281500+JohnTheFarm3r@users.noreply.github.com>
+Installed-Size: 122036
+Depends: kmod
+Filename: pool/main/linux-image-7.4.0-rc2-erhai6_7.4.0~rc2-erhai6_arm64.deb
+Size: 23061864
+MD5sum: c53ca06734b8b10df6049bcfab629eec
+SHA1: 2c75db87f57b5893aa7e3d6191041d42a6c39612
+SHA256: 26829c3e0ae7437cb68a41663ec5d725820538b56509343a007c160964b589a7
+SHA512: ac1357a8764d9bd988fac4ab3d1c97d2f6ce9dc923a702f4ec52c9cf11d9b7211cd951ce33ad75125b50cff33691d28e392de9f74dcbc45bc428a6cfa3daf47b
+Description: Linux kernel 7.4.0-rc2-erhai6 for the OnePlus Pad 3
+ The kernel modules and image. It starts once the boot images built for
+ it are flashed with fastboot, see erhai-kernel.
+
 Package: linux-image-erhai
 Architecture: arm64
 Version: 7.4.0~rc2-erhai5
@@ -900,6 +936,23 @@ MD5sum: 42c8a7477d9fc9db0e13069ec7b2f2da
 SHA1: 84e4318bb0c887f38317e55ae7e689249a871279
 SHA256: d03cf74d80fe06cab73f3409539e0ed1b4133991b9bd501105e17538cb857582
 SHA512: 3ac2c0a8757877a45c3b3bec928d6efc9d848f28ca0ff31a1bcfb21c7f638c54d20610ebd1e495c3004724935c4c889bf75bf7ea32882f43343611a5406ae4e8
+Description: Linux kernel for the OnePlus Pad 3
+ Depends on the newest kernel, so that it is installed with the updates.
+
+Package: linux-image-erhai
+Architecture: arm64
+Version: 7.4.0~rc2-erhai6
+Priority: optional
+Section: kernel
+Maintainer: JohnTheFarm3r <104281500+JohnTheFarm3r@users.noreply.github.com>
+Installed-Size: 4
+Depends: linux-image-7.4.0-rc2-erhai6 (= 7.4.0~rc2-erhai6)
+Filename: pool/main/linux-image-erhai_7.4.0~rc2-erhai6_arm64.deb
+Size: 816
+MD5sum: f6a0a84529d9486f70d9dbc88fe1ebe2
+SHA1: 5225d6fbb023580607cab0492bcb8d9ef81ad2b1
+SHA256: ad6b014d6b376864fbc56f46c59eb2cd58adc0604066e8a09eb9714f861cec0a
+SHA512: 71603883856b7045d362ffeb4d2142d8cf288e880f7964dc1ac8d6be42a695721aec6b928535569a48dc0060bf3adbe6d3c56e21b0c02b75cc20b83b526d5d7d
 Description: Linux kernel for the OnePlus Pad 3
  Depends on the newest kernel, so that it is installed with the updates.
 
