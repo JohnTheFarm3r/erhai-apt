@@ -1,20 +1,19 @@
-Package: erhai-desktop
-Architecture: arm64
-Version: 1.0.3
+Package: erhai-audio-topology
+Architecture: all
+Version: 0~git20261119.993a17d+erhai1
 Priority: optional
-Section: metapackages
-Maintainer: JohnTheFarm3r <104281500+JohnTheFarm3r@users.noreply.github.com>
-Installed-Size: 512
-Depends: erhai-repo (= 1), erhai-face-models (= 1), linux-image-erhai (= 7.4.0~rc2-erhai6), libnotify-bin, erhai-motion (= 1.1+erhai1), erhai-speakers (= 1.0+erhai1), gnome-control-center (= 1:50.3-0ubuntu0.2+erhai1), gnome-control-center-data (= 1:50.3-0ubuntu0.2+erhai1), gnome-control-center-faces (= 1:50.3-0ubuntu0.2+erhai1), gnome-settings-daemon (= 50.0-1ubuntu1+erhai1), gnome-settings-daemon-common (= 50.0-1ubuntu1+erhai1), gstreamer1.0-libcamera (= 0.8.0-1+erhai1), gstreamer1.0-pipewire (= 1.6.2-1ubuntu1.3+erhai1), hexagonrpcd (= 0.4.0-1+erhai1), iio-sensor-proxy (= 3.9-0+erhai1), libcamera-ipa (= 0.8.0-1+erhai1), libcamera-v4l2 (= 0.8.0-1+erhai1), libcamera0.8 (= 0.8.0-1+erhai1), libdrm-amdgpu1 (= 2.4.134-3+erhai1), libdrm-common (= 2.4.134-3+erhai1), libdrm2 (= 2.4.134-3+erhai1), libegl-mesa0 (= 26.3.1-1+erhai1), libfastrpc1 (= 0.0.1+git20261113-0+erhai1), libgbm1 (= 26.3.1-1+erhai1), libgl1-mesa-dri (= 26.3.1-1+erhai1), libglx-mesa0 (= 26.3.1-1+erhai1), libhexagonrpc0.4 (= 0.4.0-1+erhai1), libpipewire-0.3-0t64 (= 1.6.2-1ubuntu1.3+erhai1), libpipewire-0.3-common (= 1.6.2-1ubuntu1.3+erhai1), libpipewire-0.3-modules (= 1.6.2-1ubuntu1.3+erhai1), libspa-0.2-bluetooth (= 1.6.2-1ubuntu1.3+erhai1), libspa-0.2-libcamera (= 1.6.2-1ubuntu1.3+erhai1), libspa-0.2-modules (= 1.6.2-1ubuntu1.3+erhai1), libssc2 (= 0.4.3-0+erhai1), mesa-libgallium (= 26.3.1-1+erhai1), mesa-opencl-icd (= 26.3.1-1+erhai1), mesa-vulkan-drivers (= 26.3.1-1+erhai1), pipewire (= 1.6.2-1ubuntu1.3+erhai1), pipewire-alsa (= 1.6.2-1ubuntu1.3+erhai1), pipewire-audio (= 1.6.2-1ubuntu1.3+erhai1), pipewire-bin (= 1.6.2-1ubuntu1.3+erhai1), pipewire-pulse (= 1.6.2-1ubuntu1.3+erhai1), qbootctl (= 0.2.2-1build1+erhai1)
-Filename: pool/main/erhai-desktop_1.0.3_arm64.deb
-Size: 30512
-MD5sum: f104a458cca4d0be01fb0981d61dbecb
-SHA1: adaa0556b2c5d220bf3acd8df37f21b125de4e06
-SHA256: 8bf8d47cbe45f25a44500ddb09e35c5f9c8df1ec8308cb2b1886ea2b02f238df
-SHA512: 0328fd1e3bd1d59882fa56d0071e2292645b60edaa2dc1423664eaf1439169759495f41ecfa805e38f5464947f52a6510bfa9cf7df4cf237ea475d5d8297fbd8
-Description: Ubuntu for the OnePlus Pad 3
- The configuration of the tablet and the exact versions of the kernel
- and the hardware packages of this release.
+Section: kernel
+Maintainer: erhai <erhai@localhost>
+Installed-Size: 34
+Filename: pool/main/erhai-audio-topology_0~git20261119.993a17d+erhai1_all.deb
+Size: 2996
+MD5sum: 0fd563b42147d2cce8e970003ab85e62
+SHA1: 487d418db40c1d305d05c4ae63daee0bf9f26acd
+SHA256: 86e786a861c6f767363e471f4db8719396e7fa545be6c9a85765b031e3440210
+SHA512: 4d41ba645c7d7251057cc97f2e927a73c60146b2502dd492935e1b05240e67689e41946ac44066d2954b3b4db8313075d5e4ef639a8cb16938f7e30b5271e973
+Description: Audio DSP topology of the OnePlus Pad 3
+ The AudioReach graphs the audio DSP runs for the speakers, the microphones
+ and DisplayPort audio, loaded by the kernel's sound driver.
 
 Package: erhai-desktop
 Architecture: arm64
@@ -30,6 +29,24 @@ MD5sum: 585a6aa4b5d51cbeda02291d1c95d341
 SHA1: 7eddcce6ef020941fda06004a7bb9229f9b2cd5f
 SHA256: e2808447e78cd0bcc11e99eaf0103adbe2098e660c3789f193694ff7773c6df0
 SHA512: 6697d0cbd9486b955d907ac3c3597d3da83d053017f65868d23a90d7cee67c452d518999345f98722339991d680b31f9a03d134d852d8624f26d79c01a919f33
+Description: Ubuntu for the OnePlus Pad 3
+ The configuration of the tablet and the exact versions of the kernel
+ and the hardware packages of this release.
+
+Package: erhai-desktop
+Architecture: arm64
+Version: 1.0.5
+Priority: optional
+Section: metapackages
+Maintainer: JohnTheFarm3r <104281500+JohnTheFarm3r@users.noreply.github.com>
+Installed-Size: 552
+Depends: erhai-repo (= 1), erhai-face-models (= 1), linux-image-erhai (= 7.4.0~rc2-erhai6), libnotify-bin, erhai-audio-topology (= 0~git20261119.993a17d+erhai1), erhai-gecko-v4l2 (= 1.1+erhai1), erhai-motion (= 1.1+erhai1), erhai-speaker-dsp (= 1.0+erhai1), erhai-speakers (= 1.0+erhai1), gnome-control-center (= 1:50.3-0ubuntu0.2+erhai1), gnome-control-center-data (= 1:50.3-0ubuntu0.2+erhai1), gnome-control-center-faces (= 1:50.3-0ubuntu0.2+erhai1), gnome-settings-daemon (= 50.0-1ubuntu1+erhai1), gnome-settings-daemon-common (= 50.0-1ubuntu1+erhai1), gstreamer1.0-libcamera (= 0.8.0-1+erhai1), gstreamer1.0-pipewire (= 1.6.2-1ubuntu1.3+erhai1), hexagonrpcd (= 0.4.0-1+erhai1), iio-sensor-proxy (= 3.9-0+erhai1), libavcodec62 (= 7:8.0.1-3ubuntu2+erhai2), libavformat62 (= 7:8.0.1-3ubuntu2+erhai2), libavutil60 (= 7:8.0.1-3ubuntu2+erhai2), libcamera-ipa (= 0.8.0-1+erhai1), libcamera-v4l2 (= 0.8.0-1+erhai1), libcamera0.8 (= 0.8.0-1+erhai1), libdrm-amdgpu1 (= 2.4.134-3+erhai1), libdrm-common (= 2.4.134-3+erhai1), libdrm2 (= 2.4.134-3+erhai1), libegl-mesa0 (= 26.3.1-1+erhai1), libfastrpc1 (= 0.0.1+git20261113-0+erhai1), libgbm1 (= 26.3.1-1+erhai1), libgl1-mesa-dri (= 26.3.1-1+erhai1), libglx-mesa0 (= 26.3.1-1+erhai1), libhexagonrpc0.4 (= 0.4.0-1+erhai1), libpipewire-0.3-0t64 (= 1.6.2-1ubuntu1.3+erhai1), libpipewire-0.3-common (= 1.6.2-1ubuntu1.3+erhai1), libpipewire-0.3-modules (= 1.6.2-1ubuntu1.3+erhai1), libspa-0.2-bluetooth (= 1.6.2-1ubuntu1.3+erhai1), libspa-0.2-libcamera (= 1.6.2-1ubuntu1.3+erhai1), libspa-0.2-modules (= 1.6.2-1ubuntu1.3+erhai1), libssc2 (= 0.4.3-0+erhai1), libswresample6 (= 7:8.0.1-3ubuntu2+erhai2), libswscale9 (= 7:8.0.1-3ubuntu2+erhai2), mesa-libgallium (= 26.3.1-1+erhai1), mesa-opencl-icd (= 26.3.1-1+erhai1), mesa-vulkan-drivers (= 26.3.1-1+erhai1), pipewire (= 1.6.2-1ubuntu1.3+erhai1), pipewire-alsa (= 1.6.2-1ubuntu1.3+erhai1), pipewire-audio (= 1.6.2-1ubuntu1.3+erhai1), pipewire-bin (= 1.6.2-1ubuntu1.3+erhai1), pipewire-pulse (= 1.6.2-1ubuntu1.3+erhai1), qbootctl (= 0.2.2-1build1+erhai1)
+Filename: pool/main/erhai-desktop_1.0.5_arm64.deb
+Size: 32128
+MD5sum: 62d84a5bdf390e19df446c98b3cca409
+SHA1: 5f553e253eeba55c98481c9f0d78d57d2e27b727
+SHA256: 229c7f90cd745cda7ee3cebca8951dce651f1d5d15a62f4454cdcd4f5a44ff08
+SHA512: 8e8466b8d9e36d457b086c60603d95383a79ff6be0502be87c0f0edcda48250beb67aa8c0a9a057ea494d1d320a2b913e580591c64343ceef9b897433710dd61
 Description: Ubuntu for the OnePlus Pad 3
  The configuration of the tablet and the exact versions of the kernel
  and the hardware packages of this release.
@@ -64,6 +81,26 @@ MD5sum: de8310e483abd4deb4f709ad142af737
 SHA1: 288735f0792101d504ffabae135748450495f877
 SHA256: 367435d8a6754b2f9179c8850845d20feb764694b7218619b3c68683c7384db9
 SHA512: a8c19b7f455014099c4a42bd509a8c03f8d0955a21078109403431febb02f9b3846bc444921913a5b544f99720f051ac16aed94a0d40e4cf8bb16e97b74fd6dd
+Description: VP9 through the hardware video decoder in Firefox
+ Firefox decodes VP9 with the FFmpeg build it bundles, which has no V4L2
+ decoders. Preloaded into the desktop session, this library hides the
+ bundled VP9 decoder from Firefox, so VP9 goes to the system FFmpeg and
+ the hardware decoder of the OnePlus Pad 3.
+
+Package: erhai-gecko-v4l2
+Architecture: arm64
+Version: 1.1+erhai1
+Priority: optional
+Section: video
+Maintainer: erhai <erhai@localhost>
+Installed-Size: 79
+Depends: libc6 (>= 2.34)
+Filename: pool/main/erhai-gecko-v4l2_1.1+erhai1_arm64.deb
+Size: 4136
+MD5sum: 89e76c0bba8a4def0fdf753248c0b2c3
+SHA1: 751048b56a3fb5cce5fe767e3e73ff401447192b
+SHA256: 30a69ade6e1ce46f675a5dead37da5257fb8d692d6df759070a2628201f3c87d
+SHA512: 9395b20a061453a7567c3d302fcc659814df3f5a2ea02d9c800e1487dafddc5a9b09cd17b497af16b5c96af790598d6b63d168cb8246719518ea41d7b3e0c56c
 Description: VP9 through the hardware video decoder in Firefox
  Firefox decodes VP9 with the FFmpeg build it bundles, which has no V4L2
  decoders. Preloaded into the desktop session, this library hides the
@@ -106,6 +143,25 @@ SHA512: 461e1bcb6fc485669d8982d2d85ee2c87b7ece4447f915f40d59fad371a3c935b5e87bac
 Description: APT repository of the OnePlus Pad 3 build
  Updates of the system, the kernel and the hardware support from
  https://johnthefarm3r.github.io/erhai-apt, signed with its key.
+
+Package: erhai-speaker-dsp
+Architecture: arm64
+Version: 1.0+erhai1
+Priority: optional
+Section: sound
+Maintainer: erhai <erhai@localhost>
+Installed-Size: 77
+Depends: libc6 (>= 2.29)
+Filename: pool/main/erhai-speaker-dsp_1.0+erhai1_arm64.deb
+Size: 14740
+MD5sum: 5dc8bd1c3ebce4657b61a9a69d550592
+SHA1: 4d567aab73f71290b05733fb2c52645c06f25ebd
+SHA256: ebce66bab027325a6696d6d6c8a2807b7a3e27739150ab1b24c7e2aa72b39e29
+SHA512: 651adac10bd71c610b02abe7bdad7c6e79616c1807ebae8cc498ef04f8ffeacfd56ff1569e83b03e1e7f70bff3e6da18cf894f46bbf2036d15f5bf0713fcf41d
+Description: Speaker processing of the OnePlus Pad 3
+ The stock speaker processing of the OnePlus Pad 3, as a LADSPA plugin
+ for the PipeWire speaker sink: the music effect on the stereo signal,
+ then the per speaker tuning and protection of the six speakers.
 
 Package: erhai-speakers
 Architecture: arm64
@@ -414,6 +470,40 @@ Description: FFmpeg library with de/encoders for audio/video codecs - runtime fi
  .
  This package contains the runtime files.
 
+Package: libavcodec62
+Architecture: arm64
+Version: 7:8.0.1-3ubuntu2+erhai2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: ffmpeg
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 23514
+Depends: libaom3 (>= 3.2.0), libavutil60 (= 7:8.0.1-3ubuntu2+erhai2), libc6 (>= 2.43), libcairo2 (>= 1.2.4), libcodec2-1.2 (>= 1.2.0), libdav1d7 (>= 1.1.0), libglib2.0-0t64 (>= 2.12.0), libgsm1 (>= 1.0.18), libjxl0.11 (>= 0.8.0), liblzma5 (>= 5.1.1alpha+20120614), libmp3lame0 (>= 3.100), libopenjp2-7 (>= 2.1), libopus0 (>= 1.1), librav1e0.8 (>= 0.5.1), librsvg2-2 (>= 2.52.5), libshine3 (>= 3.1.0), libsnappy1v5 (>= 1.2.2), libspeex1 (>= 1.2~), libstdc++6 (>= 13.1), libsvtav1enc2 (>= 2.2.1), libswresample6 (>= 7:8.0.1), libtheoradec2 (>= 1.2), libtheoraenc2 (>= 1.2), libtwolame0 (>= 0.3.10), libva2 (>= 2.9.0), libvorbis0a (>= 1.1.2), libvorbisenc2 (>= 1.1.2), libvpx12 (>= 1.16.0), libwebp7 (>= 1.5.0), libwebpmux3 (>= 1.5.0), libx264-165 (>= 2:0.165.3222+gitb35605ac), libx265-215 (>= 4.1), libxvidcore4 (>= 1.2.2), libzvbi0t64 (>= 0.2.35), zlib1g (>= 1:1.2.0)
+Suggests: libcuda1, libnvcuvid1, libnvidia-encode1
+Filename: pool/main/libavcodec62_8.0.1-3ubuntu2+erhai2_arm64.deb
+Size: 9481602
+MD5sum: 68831eddac38d122f7a8a135e36026cb
+SHA1: 3ecf46f84253b1891f9a5f57c210447dcf4b54d3
+SHA256: 186a07667ac1f4c118eccb2c99e415222e96c8d99db90f164cd52172c0740681
+SHA512: 1dca5a5fd4c4d185cd73116faaad4ed549c882511f51dbec095a75b6c41d507de683865e3a882c128fddcd706ea2a2f39ee71ae4a31767da87f1533165502cbc
+Homepage: https://ffmpeg.org/
+Description: FFmpeg library with de/encoders for audio/video codecs - runtime files
+ FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.
+ .
+ This library provides a generic encoding/decoding framework and
+ contains multiple decoders and encoders for audio, video and subtitle streams,
+ and several bitstream filters.
+ .
+ The shared architecture provides various services ranging from bit stream I/O
+ to DSP optimizations, and makes it suitable for implementing robust and fast
+ codecs as well as for experimentation.
+ .
+ This package contains the runtime files.
+
 Package: libavformat62
 Architecture: arm64
 Version: 7:8.0.1-3ubuntu2+erhai1
@@ -444,6 +534,36 @@ Description: FFmpeg library with (de)muxers for multimedia containers - runtime 
  .
  This package contains the runtime files.
 
+Package: libavformat62
+Architecture: arm64
+Version: 7:8.0.1-3ubuntu2+erhai2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: ffmpeg
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 3275
+Depends: libavcodec62 (= 7:8.0.1-3ubuntu2+erhai2), libavutil60 (= 7:8.0.1-3ubuntu2+erhai2), libbluray3 (>= 1:0.2.2), libbz2-1.0, libc6 (>= 2.38), libchromaprint1 (>= 1.3.2), libdvdnav4 (>= 6.1.0), libdvdread8t64 (>= 6.1.0), libgme0 (>= 0.5.5), libgnutls30t64 (>= 3.8.1), libopenmpt0t64 (>= 0.3.0), librabbitmq4 (>= 0.6.0), librist4 (>= 0.2.6+dfsg), libsrt1.5-gnutls (>= 1.5.4), libssh-4 (>= 0.8.0), libxml2-16 (>= 2.14.1), libzmq5 (>= 4.0.1+dfsg), zlib1g (>= 1:1.2.0.2)
+Filename: pool/main/libavformat62_8.0.1-3ubuntu2+erhai2_arm64.deb
+Size: 1339444
+MD5sum: fb43662e042e02a7733d40d6b3546a3b
+SHA1: e9af4ea6d9a7c9bf1790e37e586f966e31f069ec
+SHA256: 802d1c283a1cd6e99c8c968c29b79253f5fd06a36a1cd4cba286c11cc0c90210
+SHA512: a6fb10180c810122b260a09fe9db71a4d14e77b91dd09a859cddd258e13279940da07e9d67472197ae7109a3aab8fd16530f5bfe754eeef97aefc48ab59c7d13
+Homepage: https://ffmpeg.org/
+Description: FFmpeg library with (de)muxers for multimedia containers - runtime files
+ FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.
+ .
+ This library provides a generic framework for multiplexing and demultiplexing
+ (muxing and demuxing) audio, video and subtitle streams. It encompasses
+ multiple muxers and demuxers for multimedia container formats. It also
+ supports several input and output protocols to access a media resource.
+ .
+ This package contains the runtime files.
+
 Package: libavutil60
 Architecture: arm64
 Version: 7:8.0.1-3ubuntu2+erhai1
@@ -460,6 +580,38 @@ MD5sum: b23336a2461ef63d181d761c5edef0f2
 SHA1: ce5e40758ee45233161aec772bfec98b6e943db3
 SHA256: 1a65e737335ae75783bfdb0227aae0c7ba8b7e02599cc254862d25b44f9405ee
 SHA512: a559e450a2d4fab669e6d29576f1993e6b2c0cd7e6b51b6cb9c9e855fd52bbad5d58b2e571b1e0a34d70832b821387c027ac1c3cb70250f41a6a7fdaf4b98b30
+Homepage: https://ffmpeg.org/
+Description: FFmpeg library with functions for simplifying programming - runtime files
+ FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.
+ .
+ This library is a utility library to aid portable multimedia programming.
+ It contains safe portable string functions, random number generators, data
+ structures, additional mathematics functions, cryptography and multimedia
+ related functionality (like enumerations for pixel and sample formats).
+ It is not a library for code needed by both libavcodec and libavformat.
+ The goal for this library is to be modular, small, efficient and useful.
+ .
+ This package contains the runtime files.
+
+Package: libavutil60
+Architecture: arm64
+Version: 7:8.0.1-3ubuntu2+erhai2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: ffmpeg
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 1184
+Depends: libc6 (>= 2.38), libdrm2 (>= 2.4.66), libva-drm2 (>= 1.3), libva-x11-2 (>= 1.3), libva2 (>= 2.21.0), libvdpau1 (>= 0.2), libx11-6, ocl-icd-libopencl1 | libopencl1, ocl-icd-libopencl1 (>= 1.0) | libopencl-1.2-1
+Filename: pool/main/libavutil60_8.0.1-3ubuntu2+erhai2_arm64.deb
+Size: 441366
+MD5sum: e017d99cfe8ae4b2417ebbdcc1a4ad23
+SHA1: 104999034b9ef384fcd740c68d25bc320250c155
+SHA256: 0e1e4c5d2b377a4367565b8a298745d03d9ddb2c5f753ed7cd01a911e0579f81
+SHA512: 0809b7d765a678bf614ea1133d4674447b3947b4ef9f85690424d16feefdd1b73d9f44aa0a696637bee2b41c1dd75c269e60f4265843959b689d82f7d6697554
 Homepage: https://ffmpeg.org/
 Description: FFmpeg library with functions for simplifying programming - runtime files
  FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
@@ -1046,6 +1198,50 @@ Description: FFmpeg library for audio resampling, rematrixing etc. - runtime fil
  .
  This package contains the runtime files.
 
+Package: libswresample6
+Architecture: arm64
+Version: 7:8.0.1-3ubuntu2+erhai2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: ffmpeg
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 201
+Depends: libavutil60 (>= 7:8.0.1), libc6 (>= 2.29), libsoxr0 (>= 0.1.0)
+Filename: pool/main/libswresample6_8.0.1-3ubuntu2+erhai2_arm64.deb
+Size: 74958
+MD5sum: 386d919d5af70e8e8adc7af57730a359
+SHA1: 3c7666f26757e627e9cdad6438ebf0bcef5eb747
+SHA256: 199c13a69c02a70a07e761d2ca33783faa2214a19a711e0ffe7f15759bd54a13
+SHA512: 88090b8d12a7912d5b41766ac715fa71e0336bbe743a0e944aec6d71ac78d8eff972729f2dc9959e8cc1d688e375b372036f9849d61cb64ae1096a3cfa2f865c
+Homepage: https://ffmpeg.org/
+Description: FFmpeg library for audio resampling, rematrixing etc. - runtime files
+ FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.
+ .
+ This library performs highly optimized audio resampling, rematrixing
+ and sample format conversion operations.
+ Specifically, this library performs the following conversions:
+  * Resampling is the process of changing the audio rate, for example from a
+    high sample rate of 44100Hz to 8000Hz. Audio conversion from high to low
+    sample rate is a lossy process. Several resampling options and algorithms
+    are available.
+  * Rematrixing is the process of changing the channel layout, for example from
+    stereo to mono. When the input channels cannot be mapped to the output
+    streams, the process is lossy, since it involves different gain factors
+    and mixing. Various other audio conversions (e.g. stretching and padding)
+    are enabled through dedicated options.
+  * Format conversion is the process of converting the type of samples, for
+    example from 16-bit signed samples to unsigned 8-bit or float samples.
+    It also handles packing conversion, when passing from packed layout (all
+    samples belonging to distinct channels interleaved in the same buffer), to
+    planar layout (all samples belonging to the same channel stored in a
+    dedicated buffer or "plane").
+ .
+ This package contains the runtime files.
+
 Package: libswscale9
 Architecture: arm64
 Version: 7:8.0.1-3ubuntu2+erhai1
@@ -1062,6 +1258,44 @@ MD5sum: 616d999e8bf1223d16207d119c73d399
 SHA1: 63d2885112eaa9424585e378fd9ad16b12373a2c
 SHA256: a49dc3f8c2cdf2879a608a85e816667c9d2d1e5ade26cdee8a294ac9fcc8804a
 SHA512: 73e30c87aab67d33adbb5496d6fb3855d94193512536e188783d6e354f7e1b23958eed1d72cf336cf4f38eff92ff4bdba78fc6640d76851f2ef1efbf3957849f
+Homepage: https://ffmpeg.org/
+Description: FFmpeg library for image scaling and various conversions - runtime files
+ FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.
+ .
+ This library performs highly optimized image scaling and colorspace and pixel
+ format conversion operations.
+ Specifically, this library performs the following conversions:
+  * Rescaling is the process of changing the video size. Several rescaling
+    options and algorithms are available. This is usually a lossy process.
+  * Pixel format conversion is the process of converting the image format and
+    colorspace of the image, for example from planar YUV420P to RGB24 packed.
+    It also handles packing conversion, that is converts from packed layout
+    (all pixels belonging to distinct planes interleaved in the same buffer),
+    to planar layout (all samples belonging to the same plane stored in a
+    dedicated buffer or "plane"). This is usually a lossy process in case the
+    source and destination colorspaces differ.
+ .
+ This package contains the runtime files.
+
+Package: libswscale9
+Architecture: arm64
+Version: 7:8.0.1-3ubuntu2+erhai2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: ffmpeg
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 1033
+Depends: libavutil60 (= 7:8.0.1-3ubuntu2+erhai2), libc6 (>= 2.43)
+Filename: pool/main/libswscale9_8.0.1-3ubuntu2+erhai2_arm64.deb
+Size: 391340
+MD5sum: 52ce8898e6afffd7a5f261034895dd54
+SHA1: d3af70d4c8120baec215b6a262013c09541f6e24
+SHA256: 3c68eb26baf1b686e60915b2e7f819e4d13c5e6ff5e2813750bf6a0fd287f0c9
+SHA512: 2c03717bd115856543d4fd3c6c5d259d79d35231877f7e065562a2b9ae25d74e8869a4cbc6d89de918ddd466566ebf012d24d2d12e456ac85f077d2f52250018
 Homepage: https://ffmpeg.org/
 Description: FFmpeg library for image scaling and various conversions - runtime files
  FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
