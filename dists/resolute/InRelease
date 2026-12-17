@@ -4,31 +4,31 @@ Hash: SHA512
 Architectures: arm64
 Codename: resolute
 Components: main
-Date: Fri, 11 Dec 2026 12:59:43 +0000
+Date: Thu, 17 Dec 2026 16:03:40 +0000
 Description: OnePlus Pad 3 Ubuntu
 Label: erhai
 Origin: erhai
 Suite: resolute
 MD5Sum:
- 399310d82299f5812fae3aef5dcae11a            76662 main/binary-arm64/Packages
- 4d211bc1c61c226baac1a609e374c604            22067 main/binary-arm64/Packages.gz
- c097a1296da78aa75c9cadf8e732bd73            19664 main/binary-arm64/Packages.xz
+ 9e869e69f3070a72b49ca185d829b0e4            82174 main/binary-arm64/Packages
+ b991b0fee4e9b6c597cb15715c85d819            22768 main/binary-arm64/Packages.gz
+ f40f779a91fb6c721cd9cda402d78791            20164 main/binary-arm64/Packages.xz
 SHA1:
- d85d3b52cdf61680d06be06f5c89917e69b86b42            76662 main/binary-arm64/Packages
- f65b5b7f42319fb8c10dbd7d18359a32f928ff36            22067 main/binary-arm64/Packages.gz
- fa5690eb2ea51c5bc164d6cad0d81b1105deb526            19664 main/binary-arm64/Packages.xz
+ f78f2b9ad026c7b116a99d6142ad242bada43d4b            82174 main/binary-arm64/Packages
+ 5575d3f19404f23311957388cf2b0fa6a52804b7            22768 main/binary-arm64/Packages.gz
+ 7da8a70d602229e92a9ceb0809636195b5266c77            20164 main/binary-arm64/Packages.xz
 SHA256:
- 7e03ebc05ba5dcb325ecd696ac596c6f7f567cd2fe7ce30dbb2a94df745efdbe            76662 main/binary-arm64/Packages
- 7cb51ae95055c4612d21db19d9fa73904aa6f7792294a5d04a984d1b9c7fbe76            22067 main/binary-arm64/Packages.gz
- d8d76837a86d01f0ecb1edf7cc4aec9574d1359b4eba71a565a9bfd24d60f40c            19664 main/binary-arm64/Packages.xz
+ 072d89359adce822e8e031fafede72436ba0e92e855202a238a180403361ea7c            82174 main/binary-arm64/Packages
+ d4ccd3b91052567a65f405d1a769d3946cc972c446ea29181cd24c894491adf2            22768 main/binary-arm64/Packages.gz
+ 201491549273120e225290ce4e04e5a4ad6d750be0cf6c6379d718fa52f81e39            20164 main/binary-arm64/Packages.xz
 SHA512:
- fd91f914c56faaab58556addbd15104e616a7b776f41ee44dd203654e70802c19dc6688436d63f9c7754bd0e0dc0094b76dfee72eb7d5415267e639004c10c3d            76662 main/binary-arm64/Packages
- 64228bac562d9663adbc1af4e9ef23fb3513e0d50e385ebf5f243417a16d49d3cb4a522b9aa77d9ec225315548ff826fff6da716baa93b54c41f3f6f975a12ac            22067 main/binary-arm64/Packages.gz
- 59bdc9844f0a9924243a438ff13cb7c882a414337ae9d70183c81218cd96f8bb3233dc804b539a58f9adcc31c3e9c3ac7506c7f212b5e3923dac73d298aac62d            19664 main/binary-arm64/Packages.xz
+ fe81a8d6380dfc9dc4aef6578f8696cd4e40a71cc45eb6ddd508b26756df455d5b1b1381395b06c719a4be59684727fb950a1dbf8753b5cb491e5deea31a2df3            82174 main/binary-arm64/Packages
+ b856248d7921ff5b6ad2dc4f6b6e7a9d9d59dae89e2d87eb5db18f344fc4bc90c72e83488b9b33ef1a3f32b513b6ede413b686c5b380b8f4b17c995e2556fda0            22768 main/binary-arm64/Packages.gz
+ b16dac9594960a2cac8452ceaf1d1ef2170215cd336a89ac0a3a81908518f4d43b2abf7cdde151089dfe05094ff56d16362beabf7410514df2197fe1d9ca828b            20164 main/binary-arm64/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQBC3W80gScxPGcmhdXPxnB56tlpAUCaxvzvwAKCRBXPxnB56tl
-pJNqAP9SoUvb8bYYr8gNhKCf3eDedCjD5eUVtuDJi/lwpD+okgD/an74YlZTDEk3
-ZEE+XMTvFQUO/n4WOFf4STdljfvjswc=
-=bJTm
+iHUEARYKAB0WIQQBC3W80gScxPGcmhdXPxnB56tlpAUCayQH3AAKCRBXPxnB56tl
+pPu1APsFpjmJCqz3tJZCEi/UPt1cY3KxUl83OKXnj9xKLnRfCgEAzdcvch7QS3nM
+2TyILXa/xrkBDg8ckbYbvT+gZ8r7vQk=
+=SfCQ
 -----END PGP SIGNATURE-----
